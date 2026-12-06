@@ -1,0 +1,5 @@
+node_modules/
+.claude/settings.local.json
+
+# A maintainer's own list of project names for the names test
+scripts/fixtures/project-names.local.json

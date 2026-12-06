@@ -1,0 +1,35 @@
+# Changelog
+
+Each version says what it contains, whether a project's profile must change, and which OpenSpec versions it supports.
+The supported range is the `openspec` field in `package.json`.
+
+## v0.1.0
+
+The first release.
+
+- **License:** MIT.
+- **Supported OpenSpec:** `~1.3.0`.
+- **Profile change needed:** none. A new project gets a profile from `templates/team-profile.md`.
+- **Planning layer:** the core README and `planning.md`; Product and the Architect (skills and agents); the planning
+  lead (`/team-planning-lead`), which runs a new project's first run and drafts and reviews of the vision, strategy and
+  roadmap from the main session; milestone-shaped roadmaps, terse docs, the round cap, spike briefs, Owner decisions in
+  the notes; and `check.mjs`, the drift check.
+- **Delivery layer:** `delivery.md`, `team-lead`, the Engineer, Data, Backend, SQE and Security roles, Product's and
+  the Architect's change modes, and the `team-driven` schema. Model defaults (Sonnet unless the profile says otherwise,
+  recorded beside each run's tokens); slow checks (`gate` or `after-merge`); the `team-usage` skill, which reads tokens
+  and cost from the session records.
+- **Any session:** the install writes a marked block into `AGENTS.md` and `CLAUDE.md` (creating either; text outside
+  the markers untouched; `CLAUDE.md` imports `AGENTS.md`) telling a session to run a change with `team-lead`, and in a
+  tool that cannot start role agents to act as each role in turn. The blocks are replaced on upgrade; an edited block
+  fails `team:check` and stops the install without `--force`.
+- **Gate:** `.claude/team/gate.mjs` and a `team:gate` script. `npm run team:gate -- origin/<base>` passes docs, release
+  and reinstall pull requests and a valid change (test plan, groups ticked, archive all ticked). An archive pull request
+  also needs a usage record in the archived review notes (`Usage: recorded` or `Usage: missing: <reason>`) and, when the
+  profile names a trials log, a retro entry naming the change. Exit 0 passed, 1 a rule failed, 2 could not judge.
+- **Install script:** `npx github:jakelevsen/specdonewright#v0.1.0 install --layers planning[,delivery]`, or the developer
+  form with `--ref`. It checks Git, Node 22 or later and OpenSpec first, copies the layers, writes
+  `.claude/team/manifest.json`, creates the profile, and adds `team:check` (and with delivery, `team:gate`) to
+  `package.json`. It refuses to overwrite edited core files without `--force`.
+- **Findings:** projects send findings, not changes (`docs/findings/`).
+- **Earlier name:** a block written under the product's earlier name (`<!-- agent-team:begin` ... `<!-- agent-team:end -->`) is found and replaced in place with the current markers, so an upgrading project keeps one block.
+- **Not yet proven:** Copilot's coding agent and CLI loading `AGENTS.md`; the after-merge flow in a real project.

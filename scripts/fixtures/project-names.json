@@ -1,0 +1,4 @@
+{
+  "comment": "Names that must never appear in the core (layers/, templates/). Invented examples; a maintainer adds real project names in project-names.local.json beside this file, which is not committed.",
+  "names": ["Quillmere", "Brasswick", "Zorblat", "Fennick", "Pellowin", "Tallowmark"]
+}

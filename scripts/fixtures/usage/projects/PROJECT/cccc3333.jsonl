@@ -1,0 +1,2 @@
+{"type":"user","timestamp":"2026-11-05T08:00:00.000Z","gitBranch":"main","message":{"role":"user","content":"start"}}
+{"type":"assistant","timestamp":"2026-11-05T08:01:00.000Z","gitBranch":"main","message":{"id":"mc1","model":"model-opus","role":"assistant","usage":{"input_tokens":3333,"output_tokens":33,"cache_read_input_tokens":0,"cache_creation_input_tokens":0}}}

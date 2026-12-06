@@ -1,0 +1,1 @@
+{"type":"assistant","timestamp":"2026-11-12T09:20:00.000Z","gitBranch":"main","message":{"id":"mo1","model":"model-sonnet","role":"assistant","usage":{"input_tokens":7,"output_tokens":7,"cache_read_input_tokens":7,"cache_creation_input_tokens":7}}}

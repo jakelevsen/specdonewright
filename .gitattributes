@@ -1,0 +1,8 @@
+# Core files are parsed by tools that expect LF: with CRLF the agents stop loading.
+layers/** text eol=lf
+docs/** text eol=lf
+*.md text eol=lf
+*.mjs text eol=lf
+*.sh text eol=lf
+*.json text eol=lf
+scripts/** text eol=lf

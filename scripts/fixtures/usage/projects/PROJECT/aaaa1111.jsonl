@@ -1,0 +1,10 @@
+{"type":"user","timestamp":"2026-11-10T10:00:00.000Z","gitBranch":"change/x","message":{"role":"user","content":"start"}}
+{"type":"assistant","timestamp":"2026-11-10T10:01:00.000Z","gitBranch":"change/x","message":{"id":"m1","model":"model-opus","role":"assistant","usage":{"input_tokens":100,"output_tokens":10,"cache_read_input_tokens":1000,"cache_creation_input_tokens":500}}}
+{"type":"assistant","timestamp":"2026-11-10T10:01:01.000Z","gitBranch":"change/x","message":{"id":"m1","model":"model-opus","role":"assistant","usage":{"input_tokens":100,"output_tokens":20,"cache_read_input_tokens":1000,"cache_creation_input_tokens":500}}}
+{"type":"assistant","timestamp":"2026-11-10T10:01:02.000Z","gitBranch":"change/x","message":{"id":"m1","model":"model-opus","role":"assistant","usage":{"input_tokens":100,"output_tokens":30,"cache_read_input_tokens":1000,"cache_creation_input_tokens":500}}}
+{"type":"assistant","timestamp":"2026-11-10T10:02:00.000Z","gitBranch":"change/x","message":{"id":"m2","model":"model-opus","role":"assistant","usage":{"input_tokens":200,"output_tokens":40,"cache_read_input_tokens":2000,"cache_creation_input_tokens":0}}}
+{"type":"assistant","timestamp":"2026-11-10T10:03:00.000Z","gitBranch":"change/x","message":{"id":"m3","model":"model-sonnet","role":"assistant","usage":{"input_tokens":5,"output_tokens":6,"cache_read_input_tokens":7,"cache_creation_input_tokens":8}}}
+{"type":"cost-state","sessionId":"x","totalCostUSD":1,"totalDuration":1000}
+{"type":"cost-state","sessionId":"x","totalCostUSD":2.5,"totalDuration":1000}
+{"type":"cost-state","sessionId":"x","totalCostUSD":4,"totalDuration":1000}
+{"type":"user","timestamp":"2026-11-10T11:00:00.000Z","gitBranch":"change/x","message":{"role":"user","content":"later"}}

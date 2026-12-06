@@ -1,0 +1,2 @@
+{"type":"user","timestamp":"2026-11-10T10:05:00.000Z","gitBranch":"change/x","message":{"role":"user","content":"PROMPT_MARKER_A1 do the work"}}
+{"type":"assistant","timestamp":"2026-11-10T10:35:00.000Z","gitBranch":"change/x","message":{"id":"ma1","model":"model-sonnet","role":"assistant","usage":{"input_tokens":11,"output_tokens":22,"cache_read_input_tokens":33,"cache_creation_input_tokens":44}}}

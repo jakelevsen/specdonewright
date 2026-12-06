@@ -1,0 +1,4 @@
+{"type":"user","timestamp":"2026-11-08T08:00:00.000Z","gitBranch":"other","message":{"role":"user","content":"start"}}
+{"type":"assistant","timestamp":"2026-11-08T08:01:00.000Z","gitBranch":"other","message":{"id":"md1","model":"model-opus","role":"assistant","usage":{"input_tokens":4444,"output_tokens":44,"cache_read_input_tokens":0,"cache_creation_input_tokens":0}}}
+{"type":"cost-state","sessionId":"x","totalCostUSD":1,"totalDuration":1000}
+{"type":"cost-state","sessionId":"x","totalDuration":1000}

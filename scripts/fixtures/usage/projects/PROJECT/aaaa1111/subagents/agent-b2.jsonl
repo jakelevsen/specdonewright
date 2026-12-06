@@ -1,0 +1,2 @@
+{"type":"user","timestamp":"2026-11-10T10:40:00.000Z","gitBranch":"change/x","message":{"role":"user","content":"PROMPT_MARKER_B2 review"}}
+{"type":"assistant","timestamp":"2026-11-10T10:41:00.000Z","gitBranch":"change/x","message":{"id":"mb2","model":"model-haiku","role":"assistant","usage":{"input_tokens":1,"output_tokens":2,"cache_read_input_tokens":3,"cache_creation_input_tokens":4}}}
