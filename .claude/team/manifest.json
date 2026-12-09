@@ -1,0 +1,46 @@
+{
+  "version": "0.1.0",
+  "commit": "6c994d565b1fc26a2dc817be7f043361e36ff41b",
+  "layers": [
+    "planning",
+    "delivery"
+  ],
+  "files": {
+    ".claude/agents/team-architect.md": "eb9fc849de766445880324813d7ec5248aeac12248223d4303ab707ac970d268",
+    ".claude/agents/team-backend.md": "e0f4b48577c27a2c4caed4b097177ebed1627980ba52a5e9d74977e1c6a00c4d",
+    ".claude/agents/team-data.md": "7cd470714d52a3ac378a290db523ae2de87ac5161177afd2aa02e6d22a35f87f",
+    ".claude/agents/team-engineer.md": "4d6444dffd02e7e5216a30afe24bdaf1ad09c4ad9ab0441bcfc572369e85b7a3",
+    ".claude/agents/team-product.md": "60d862019438542eb548aa569f2bba9964de141ab40c05b06bf680a9f672b267",
+    ".claude/agents/team-security.md": "1c6df32fdfa6a2728e61677d71b6bc27fb1471023c25b4be15d7fd302765b2ca",
+    ".claude/agents/team-sqe.md": "d50d95c7a294ff87b9038b3eacecb3ad175566dd5ce75696a5189495a31c3380",
+    ".claude/skills/team-architect/SKILL.md": "94b3163b5ae96231325f73945c400bd81c57fa09c681ecd60aa849ab8490fd08",
+    ".claude/skills/team-architect/delivery.md": "1c328c63d36b5f8f5d41450f739361a17d161ee5811e3e96ca4092b86cf497d9",
+    ".claude/skills/team-backend/SKILL.md": "07e60c259a664b98f7d1dec129e52757c1951d0b342786b6d86e982f2040c7e8",
+    ".claude/skills/team-data/SKILL.md": "803f55c50faa7f823adf827d4453e0623ee9619f8fcd8f2d2efe71567adde532",
+    ".claude/skills/team-engineer/SKILL.md": "ded8e1e0053822ee42a1bf2d4ed477ac8e10858e107afad9cdd0038b89791b66",
+    ".claude/skills/team-lead/SKILL.md": "62440800c9fed2f13a7bed52ac4a0cc10866906096c928e1de074d1899c3e5ee",
+    ".claude/skills/team-planning-lead/SKILL.md": "e4f80d600e04f3b252917be90fec1e85b843c2767f855d72e5d65077a1677ce3",
+    ".claude/skills/team-product/SKILL.md": "e3f1f41cc7c6a0be0110e6950115c453c3c52a9152dcbc75e37947b748524688",
+    ".claude/skills/team-product/delivery.md": "3857c62e2769c24fec3761c6b593eaefbf20b640e32c78ee91582190f207c360",
+    ".claude/skills/team-security/SKILL.md": "9ea99c86eb4f9cac3b334f4f29c830b838fec689f773d31a0dcbf0e49e1d7b30",
+    ".claude/skills/team-sqe/SKILL.md": "8f36462617672911323d56b1e07b230efcd0aa2a91653400383b8cf6a5d8fd64",
+    ".claude/skills/team-usage/SKILL.md": "f5582384d2718282ddd0e2f205f7f4ed2fe26b3b9114177e275744d51f6ff304",
+    ".claude/skills/team-usage/usage.mjs": "423737903fc1b560eaa5bd2bc93497faa81a03e49220543a09fb9342baf4ea4a",
+    ".claude/team/README.md": "7c74fd67e445e6c6c46d0a9d7d4bbe71b78116bc08555bc94a40c6f1499fc460",
+    ".claude/team/check.mjs": "dbbb468b9c0fff9731063fa11482bc6f0442842a16e203ae8267fdd7d13b1c87",
+    ".claude/team/delivery.md": "c60b82f30f78112781843e3bb6077a547a07dcf3c2ee6559df416310c8625d83",
+    ".claude/team/gate.mjs": "945cd31910bbda2a74396ef720f43fcf8705a1547cf1dcdec28a9f250b2e87ab",
+    ".claude/team/planning.md": "15db289cffbe530ff77b8cfa03db9e546909e8ffe0ba9abaa8d65262140d4ad6",
+    "openspec/schemas/team-driven/schema.yaml": "1077ae830e0f8fe97bac3abb19af9735dab4d73a49bbbf0bb8ffaa7b9d24aa7a",
+    "openspec/schemas/team-driven/templates/design.md": "3251f08057d142f6e3c26f65f5f100ab602ee7ce880d5503bfaa45668ba19f59",
+    "openspec/schemas/team-driven/templates/proposal.md": "a59bed15b19814a86ad12936bdf8bc9bfc3e414c4a48688e44c530094a816faa",
+    "openspec/schemas/team-driven/templates/review-notes.md": "64b966d4371b469ab819ca005557f7a97f12c605293f4067fae793ff65975555",
+    "openspec/schemas/team-driven/templates/spec.md": "e025078f238dc6e4df552a1e0a140cf9efce0bbdecbeb9f45837d45ed91dca01",
+    "openspec/schemas/team-driven/templates/tasks.md": "b2a6a4c08c15f347a1d8c3e2d43e0c8fb066dc5cc0feb795f47555f176f9c421",
+    "openspec/schemas/team-driven/templates/test-plan.md": "eb9f7cbbe36493d5634204445c2726b5d01598d7e11d082d49a5b10943909d03"
+  },
+  "blocks": {
+    "AGENTS.md": "6c9477d35b9283ec8a31927dfb5b792358b38ec94aac36e5f7f32e42ac0d0203",
+    "CLAUDE.md": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+  }
+}
