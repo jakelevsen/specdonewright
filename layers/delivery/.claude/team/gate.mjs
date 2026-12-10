@@ -12,7 +12,7 @@ const POINTER = 'See `.claude/team/delivery.md` (Phase flow, Chores).';
 
 // Paths, refs and git's messages are untrusted: control characters go before anything is printed, so a crafted name
 // cannot start a CI log command (a line beginning ::).
-const clean = (text) => String(text).replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]/g, '');
+const clean = (text) => String(text).replace(/[\p{Cc}\u2028\u2029]/gu, ''); // \p{Cc}: U+0000-001F, U+007F-009F
 const list = (paths) => paths.map(clean).join(', ');
 const stop = (message) => { throw Object.assign(new Error(message), { exit: 2 }); };
 const fail = (message) => { throw Object.assign(new Error(message), { exit: 1 }); };

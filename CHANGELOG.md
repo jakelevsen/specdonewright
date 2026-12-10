@@ -3,6 +3,14 @@
 Each version says what it contains, whether a project's profile must change, and which OpenSpec versions it supports.
 The supported range is the `openspec` field in `package.json`.
 
+## v0.1.1
+
+- **Fix:** `gate.mjs` now passes a project's ESLint as installed: the filter that drops control characters from what it
+  prints no longer writes them in a regular expression (`no-control-regex`). A test keeps every core script free of
+  them.
+- **Supported OpenSpec:** `~1.3.0`.
+- **Profile change needed:** none.
+
 ## v0.1.0
 
 The first release.

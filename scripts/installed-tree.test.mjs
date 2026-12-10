@@ -232,3 +232,20 @@ test('gate.mjs is a core file in the manifest and the manifest holds blocks only
   const planning = installReal('planning');
   assert.ok(!('blocks' in rootManifest(planning)));
 });
+
+// The core's scripts run inside a project and must pass its lint as installed. ESLint's recommended no-control-regex
+// rejects a control character in a regular expression, so the core's scripts hold none.
+test('No core script holds a control character in a regular expression', () => {
+  const project = installReal('planning,delivery');
+  const scripts = treeFiles(project).filter((p) => p.endsWith('.mjs'));
+  assert.ok(scripts.length > 0);
+  const escape = /\\(x[01][0-9a-f]|u00[01][0-9a-f]|x7f|u007f|x[89][0-9a-f]|u00[89][0-9a-f])/i;
+  for (const file of scripts) {
+    const lines = readFileSync(join(project, file), 'utf8').split('\n');
+    lines.forEach((line, i) => {
+      for (const literal of line.match(/\/(?:\\.|\[(?:\\.|[^\]\\])*\]|[^/\\\n[])+\/[a-z]*/g) ?? []) {
+        assert.doesNotMatch(literal, escape, `${file}:${i + 1} ${literal}`);
+      }
+    });
+  }
+});
