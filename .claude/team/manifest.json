@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "commit": "6c994d565b1fc26a2dc817be7f043361e36ff41b",
+  "version": "0.1.1",
+  "commit": "609bd2b8cb73d272711af503b76c3593022577ed",
   "layers": [
     "planning",
     "delivery"
@@ -29,7 +29,7 @@
     ".claude/team/README.md": "7c74fd67e445e6c6c46d0a9d7d4bbe71b78116bc08555bc94a40c6f1499fc460",
     ".claude/team/check.mjs": "dbbb468b9c0fff9731063fa11482bc6f0442842a16e203ae8267fdd7d13b1c87",
     ".claude/team/delivery.md": "c60b82f30f78112781843e3bb6077a547a07dcf3c2ee6559df416310c8625d83",
-    ".claude/team/gate.mjs": "945cd31910bbda2a74396ef720f43fcf8705a1547cf1dcdec28a9f250b2e87ab",
+    ".claude/team/gate.mjs": "7442f25dff6cdcce92fd8948e6d6c6db19b850d26e6c6e3e5e17d1077e0beec5",
     ".claude/team/planning.md": "15db289cffbe530ff77b8cfa03db9e546909e8ffe0ba9abaa8d65262140d4ad6",
     "openspec/schemas/team-driven/schema.yaml": "1077ae830e0f8fe97bac3abb19af9735dab4d73a49bbbf0bb8ffaa7b9d24aa7a",
     "openspec/schemas/team-driven/templates/design.md": "3251f08057d142f6e3c26f65f5f100ab602ee7ce880d5503bfaa45668ba19f59",
