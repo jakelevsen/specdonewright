@@ -3,13 +3,16 @@
 Each version says what it contains, whether a project's profile must change, and which OpenSpec versions it supports.
 The supported range is the `openspec` field in `package.json`.
 
-## Unreleased
+## v0.1.5
 
 - **Meeting run:** the planning lead has a fourth run, for planning with the team in the room. It calls no agents
   until the close, writes only what the room says, marks changed rows `[not final]`, and at the close has one Product
   agent check them against the vision and strategy. It keeps no notes file and no `Rounds:` line. Anything with no
   place yet goes to a new Ideas section of `ROADMAP.md`, one line linking to a doc under `docs/ideas/`.
 - **Profile change needed:** none. Add `[ideas](../ideas/)` to the "Also read when relevant" line if wanted.
+- **Roadmap change needed:** add an `## Ideas` section after the roadmap's items table, once, with one line saying what
+  it is (a holding place for ideas with no place yet, each line linking to a doc under `docs/ideas/`; not items, not
+  ordered). The install does not add it. Do not create `docs/ideas/`: the first idea does.
 
 ## v0.1.4
 
