@@ -28,11 +28,17 @@ and the profile, and works in this order, writing one-line proposals with a reas
 2. **Milestones:** does each give a user a result, its exit test observe every row, and no row hold history or run long?
 3. **Order:** is each item still wanted, one change, and placed after what it depends on and the risks it spikes?
 
-Every item names its milestone and the strategy point it serves; one that cannot is listed as such, not ordered.
+Every item names its milestone and the strategy point it serves; one that cannot is listed as such, not ordered. An idea with no place yet is a line linking to a doc under `docs/ideas/`: not an item, not ordered, not counted toward an exit test, and never first on the ready list.
 
 **First run** of a new project, led by the planning lead, once the profile's doc map names the vision and roadmap files:
 Product drafts the vision and strategy, in short, for the owner to approve; then both roles draft the roadmap in this
 mode, for the owner to order and approve. It ends there, with the top ready item named.
+
+**Meeting run:** the owner plans with the team in the room, and the lead calls no agents until the close. It writes only
+what the room approves, where it says, and marks each changed row or heading `[not final]`. At the close one fresh
+Product agent reviews the marked edits against the vision and strategy, with no work items or proposals; the lead
+removes the marks. The lead checks the result against these rules and names each gap, such as a milestone without an
+exit test, without filling it. A meeting run has no notes file and no `Rounds:` line.
 
 ## Keep a change small
 
