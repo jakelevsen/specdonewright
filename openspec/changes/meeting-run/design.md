@@ -16,8 +16,8 @@ none. Core stays free of project names.
 
 **Goals:**
 - A meeting run in the skill, with "calls no agents during the meeting" as its own numbered step.
-- A way to mark meeting edits not final, a close step, and a holding place for ideas with no clear place (owner decision
-  7), all with no new file.
+- A way to mark meeting edits not final, a close step, and a holding place for ideas with no clear place (owner decisions
+  7 and 8: a roadmap line and one small doc per idea), with no notes file.
 - Product's review at the close, limited as decision 4 says.
 
 **Non-Goals:**
@@ -67,32 +67,57 @@ no in round 2); marks removed before the review, which leaves Product nothing to
 A session that ends without a close leaves its marks. The next meeting run starts by listing any `[not final]` it finds
 and asking the room to close or settle them; no other run is changed.
 
-**4. Ideas with no clear place (question 7, superseded by owner decision 7): the lead captures it at once in an
-`## Ideas` section of `ROADMAP.md`, after the Items table, and does not ask the room.** Why: asking slows the meeting
-(decision 7), and a line in a holding section is not a claim about where the thing belongs. Rejected: asking the room
-and writing nothing (the old Q7 answer, which the owner overruled); a best guess in the Items table (an unapproved row);
-a new ideas file (a new file; the roadmap is already what the room looks at).
-- *Entry:* one plain line, the idea in the room's words. No ID, milestone, strategy point, owner or state. The lead adds
-  nothing else, not even a date. The section opens with one line saying what it is.
-- *Marker:* none. An idea is not final by definition, so `[not final]` would add nothing, and the close has nothing to
-  remove from it.
-- *Roadmap rules* (one sentence in `planning.md`, next to "Every item names its milestone"): an idea is not an item, is
-  not ordered, is not counted toward a milestone's exit test, and is never the top ready item. The rule "an item that
-  cannot name its milestone and strategy point is listed as such, not ordered" stays as it is; an idea is simply not
-  yet an item.
-- *Who moves it:* the room, at a later meeting or at the close, by saying where it goes; the lead then writes the row
-  (or vision text) marked `[not final]` and removes the line from Ideas (moved, not copied). A roadmap review may also
-  propose a placement or a drop as a one-line proposal for the owner to approve, like any other roadmap proposal. Product
-  drafts no work item from an idea (decision 4 of the owner), at the close or elsewhere. The lead never places an idea
-  on its own.
-- *Product's close review reads the Ideas section: no.* It reads only the marked edits. An idea is not yet a claim on
-  the strategy, so there is nothing to check, and reading ideas invites Product to draft from them. The roadmap review
-  reads the whole roadmap, ideas included, as it reads everything else.
-- *Tests and specs:* no test reads `ROADMAP.md`, so none breaks. `planning.md` gains the one sentence, so it names
-  "idea" but no delivery role (installed-tree test) and leaves the section order and **First run** paragraph alone.
-  `roadmap-review-mode` and `planning-layer` need no change: ideas are not items, so "every item names its milestone"
-  is untouched. The `planning-lead` delta gains one scenario: a thing said with no place is written to Ideas and the
-  room is not asked.
+**4. Ideas with no clear place (question 7, superseded by owner decisions 7 and 8): the lead captures it at once, with
+no question to the room, as one line in an `## Ideas` section of `ROADMAP.md` (after the Items table) that links to
+the idea's own doc under `docs/ideas/`.** Why: asking slows the meeting (decision 7), a line in a holding section is not
+a claim about where the thing belongs, and the doc keeps the context so neither idea nor context is lost (decision 8).
+Rejected: asking the room and writing nothing (the old Q7 answer); a best guess in the Items table (an unapproved row);
+one shared ideas file (a long file the room does not read, and context from many ideas mixed); the context inline in the
+roadmap (the roadmap is a table of rows, and context would grow it).
+- *Roadmap line:* `- [Title](docs/ideas/<slug>.md)`: the title in the room's words, and the link. No ID, milestone,
+  strategy point, owner, state or date. The section opens with one line saying what it is. No marker: an idea is not
+  final by definition, and the close has nothing to remove.
+- *Idea doc, as little as possible:* a `# Title` heading (the same words as the roadmap line), the idea in a sentence or
+  two, then the context said in the room, in the room's words. No front matter, date, owner, state or section headings.
+  The lead writes it at once in the meeting, in the same step as the roadmap line, without asking the room.
+- *Template: none.* One sentence in the skill step gives the rule (heading, idea, context in the room's words). A
+  template file is a new file and a format the owner has not asked for, and the rule is short enough to hold in text.
+- *File name:* `docs/ideas/<slug>.md`, the slug the title in lower case with hyphens. No date, number or ID, so a name
+  never needs to change when the idea is placed. A slug already in use is the same idea, so see the next point.
+- *Room returns to an idea:* yes, the lead adds to the existing doc, also without asking: it appends the new context
+  below the old, in the room's words, and never rewrites or deletes earlier text. It does not write a second doc for
+  the same idea.
+- *Placed or dropped:* the doc is kept as the record and is never deleted by the lead. When the room places the idea,
+  the lead writes the row (or vision text) marked `[not final]`, links the idea doc from it for context, removes the
+  line from Ideas (moved, not copied) and leaves the doc as it is. When the room drops it, the lead removes the line
+  from Ideas and appends one line to the doc, `Dropped: <the room's reason>`, so a reader of the doc knows. Why keep:
+  the owner's point is that context is not lost, and a deleted doc loses it; a kept doc is small and costs nothing to
+  carry. Rejected: deleting on place or drop (loses the context the owner asked to keep); keeping a "Placed" line with a
+  row ID (an ID can change, and the row's link already says it).
+- *Roadmap rules* (one sentence in `planning.md`, next to "Every item names its milestone"): an idea is a line linking
+  to its doc under `docs/ideas/`, not an item, not ordered, not counted toward a milestone's exit test, and never the
+  top ready item. The rule "an item that cannot name its milestone and strategy point is listed as such, not ordered"
+  stays; an idea is simply not yet an item.
+- *Who moves it:* the room, at a later meeting or at the close, by saying where it goes. A roadmap review may also
+  propose a placement or a drop as a one-line proposal for the owner to approve. Product drafts no work item from an
+  idea (decision 4 of the owner), at the close or elsewhere. The lead never places or drops an idea on its own.
+- *Product's close review reads the Ideas section and the idea docs: no.* It reads only the marked edits. An idea is
+  not yet a claim on the strategy, and reading ideas invites Product to draft from them. The roadmap review reads the
+  whole roadmap, ideas included, and may open an idea doc to write a placement proposal.
+- *Doc map: `docs/ideas/` does not join it.* The doc map names roles other docs rely on, and the roadmap's links
+  already lead to each idea doc. An idea doc holds no fact other docs repeat, so editing one is never a "rewrite of a
+  doc in the doc map" and starts no final check. The layer's README doc-role table gains no row (no core growth); this
+  repository's profile adds `docs/ideas/` to its "Also read when relevant" line, a project doc. A planning-only project
+  gets the path from the skill step and `planning.md` sentence, as `docs/planning/` is the default for planning notes.
+  The owner's example "next to `docs/architecture`" is only a pointer: this repository has no such folder (the
+  architecture doc is `README.md`), and the path stays `docs/ideas/`.
+- *Tests and specs:* no test reads `ROADMAP.md`, `docs/ideas/` or the skill's step text for ideas, so none breaks. The
+  install tests and `scripts/installed-tree.test.mjs` check names of delivery roles, `team-lead` and `review-notes.md`;
+  `docs/ideas/` is a path, not a name they list, so the new text passes. No test checks links in the roadmap. `planning.md`
+  keeps its section order and **First run** paragraph. `planning-layer` (doc roles, final check) and
+  `roadmap-review-mode` need no change: ideas are not items, and `docs/ideas/` is not a doc role. The `planning-lead`
+  delta gains scenarios: a thing said with no place is written as a roadmap line linking to a new idea doc and the room
+  is not asked; the room returning to an idea appends to its doc; a placed idea's doc is kept and linked from the row.
 
 **5. How "calls no agents" is checked.** Text cannot stop a session, so two checks, neither claiming to prevent it:
 - A text check: `scripts/roadmap-review.test.mjs`, or a small test beside it, asserts the skill has a numbered step
@@ -106,12 +131,13 @@ review is not a round. The approval that counts is the owner's, who is in the ro
 text must say this (round 1 finding 2).
 
 **7. Files and size.** `SKILL.md`: description line loses "Calls Product and the Architect" for "Calls Product and the
-Architect, except in a meeting run"; step 1 +clause; new steps 2, 3 and 7; steps 2 to 4 of today move to 4 to 6 and
-gain "other runs". About +11 lines net. `planning.md`, Roadmap review: one paragraph after **First run**, about +8
-lines: what a meeting run is, the marker, the close, Product's limited review, the roadmap-rules check, the Ideas rule. It names no
+Architect, except in a meeting run"; step 1 +clause; new steps 2, 3 and 7 (step 3 also gives the idea-doc rule); steps 2 to 4 of today move
+to 4 to 6 and gain "other runs". About +12 lines net. `planning.md`, Roadmap review: one paragraph after **First run**, about +9
+lines: what a meeting run is, the marker, the close, Product's limited review, the roadmap-rules check, the Ideas rule
+and `docs/ideas/`. It names no
 delivery role, `team-lead` or `review-notes.md`. `README.md` "Using planning alone" steps 2 and 3: the run list gains
 the meeting run, and "It calls Product and the Architect" gains "except in a meeting run", about +3 lines. The `.claude/`
-copies are re-installed from `layers/planning/`. Total in skills and core files is about 22 net lines (11 + 8 + 3), over the 10 a
+copies are re-installed from `layers/planning/`. Total in skills and core files is about 24 net lines (12 + 9 + 3), over the 10 a
 change may add without the owner's yes (see Open Questions).
 
 ## Risks / Trade-offs
@@ -126,16 +152,18 @@ change may add without the owner's yes (see Open Questions).
 
 ## Migration Plan
 
-Edit the two sources in `layers/planning/`, README and ROADMAP.md (R34 row and the new Ideas section), re-install the
-`.claude/` copies, run the tests. Rollback is reverting the pull request; nothing in a project's data changes.
+Edit the two sources in `layers/planning/`, README and ROADMAP.md (R34 row and the new Ideas section), this profile's
+"Also read when relevant" line (`docs/ideas/`), re-install the
+`.claude/` copies, run the tests. Rollback is reverting the pull request; nothing in a project's data changes. `docs/ideas/` is created by the first idea, not by this change.
 
 ## Open Questions
 
-- Net lines about 22 in skills and core files, over the 10 allowed without the owner's yes. The `ROADMAP.md` Ideas
-  section is a project doc, not counted. Recommendation: yes. Cut list, in order, if no: the unclosed-session clause
-  (-2), the README gain (-3), the Product-model line in the closing message (-1) leaves about 16; getting to 10 also
-  needs the `planning.md` paragraph cut to 3 lines, which drops the roadmap-rules sentence the Ideas rule needs, so the
-  Architect does not recommend going that far. Triage: blocks this change; owner decides.
+- Net lines about 24 in skills and core files (12 + 9 + 3), over the 10 allowed without the owner's yes. The
+  `ROADMAP.md` Ideas section, the idea docs and the profile line are project docs, not counted. Recommendation: yes.
+  Cut list, in order, if no: the unclosed-session clause (-2), the README gain (-3), the Product-model line in the
+  closing message (-1) leaves about 18; getting to 10 also needs the `planning.md` paragraph cut to 3 lines, which drops
+  the roadmap-rules sentence the Ideas rule needs, so the Architect does not recommend going that far. Triage: blocks
+  this change; owner decides.
 - Review at every close (not on request) is the lead's reading of decision 4, which the owner may correct. Triage:
   assumed; the design states it.
-- Proposal wording for the Ideas section: applied to the proposal by the lead.
+- Proposal wording for the Ideas section (owner decision 8): applied to the proposal by the lead.

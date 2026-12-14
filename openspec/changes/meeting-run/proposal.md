@@ -29,8 +29,10 @@ of R34.
 - The lead checks the result against the roadmap rules (each milestone has a goal and an exit test, each item names its
   milestone and strategy point, the order is approved) and names gaps for the room to settle, without filling them.
 - The lead writes only what the room approves into the roadmap and vision.
-- Anything said in a meeting with no clear place is written at once to an Ideas section of `ROADMAP.md`, one plain
-  line, not an item, not ordered, never the top ready item, to be placed later by the room or a roadmap review.
+- Anything said in a meeting with no clear place is written at once, with no question to the room, as one line in an
+  Ideas section of `ROADMAP.md` (a title and a link, not an item, not ordered, never the top ready item) that links to
+  its own short doc under `docs/ideas/`, which holds the idea and the context said in the room. The doc is kept when the
+  room places or drops the idea, and the room places it later or a roadmap review proposes it.
 - After the meeting, Product reviews the roadmap edits only for whether they affect the strategy or vision and stay
   coherent with them, and names what does not fit. Product drafts no work items or proposals from the meeting: the
   room owns those.
@@ -67,5 +69,7 @@ None.
 - `openspec/specs/planning-lead/spec.md` (changed through this change's delta).
 - `ROADMAP.md`: the R34 row, reworded as above to the due-check and the standing agenda.
 - `ROADMAP.md`: an `## Ideas` section after the Items table (this change creates it with its opening line);
-  `planning.md` gains one sentence on ideas.
+  `docs/ideas/` holds one doc per idea, created by the first idea, not by this change; `planning.md` gains one sentence
+  on ideas and the SKILL.md meeting step gains the rule for the idea doc; `docs/ideas/` is not added to the doc map's
+  roles.
 - Nothing changes for delivery runs or for the planning-only install, which still carries the lead as a skill only.
