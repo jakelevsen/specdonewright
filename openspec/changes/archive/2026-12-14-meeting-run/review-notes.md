@@ -234,7 +234,6 @@ list does not mention R34's old wording).
   SQE 2 runs (one continued), about 72k (test plan 27k, read-through 21k and 24k).
   Engineer: builder about 68k (group 1 30k, round 2 39k); reviewer about 56k (25k and 32k).
   Main session (Opus) tokens and time not captured; cost not recorded for any run.
-  Usage: missing: main-session tokens and all dollar costs were not captured; agent tokens are recorded above.
 
 - Archive link repoint: no link changed. The one `../` target, `../ideas/` in tasks.md 1.5, is inside a code span and
   was skipped; none left unresolved.
@@ -280,5 +279,7 @@ list does not mention R34's old wording).
 
 10. Q8 size: "yes" (about 24 net lines in skills and core files). Q9: "yes", Product's coherence review runs at every
     close.
+
+Usage: missing: main-session tokens and all dollar costs were not captured; agent tokens are in Lead notes.
 
 Rounds: 7
