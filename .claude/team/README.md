@@ -82,7 +82,7 @@ exactly one of:
 **The cap is two rounds per artifact**; blockers left after it go to the human. A first draft is round 0; a round is one
 review. The notes file ends with a `Rounds:` line.
 
-**In a planning run, the planning lead (`team-planning-lead`) applies the triage and the round cap.** It starts the notes
+**In a planning run, the planning lead (`team-planning-lead`) applies the triage and the round cap.** (A meeting run has no notes file, triage or round cap; see `planning.md`.) It starts the notes
 file at `Rounds: 0`, adds 1 after each review, names the round in each prompt, and puts each question to the owner
 one at a time, with a recommendation. Each answer of the owner's goes in the notes file's **Owner decisions** section,
 just above the `Rounds:` line: one line each, with the date and the owner's words in short.
