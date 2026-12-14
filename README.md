@@ -89,8 +89,8 @@ experimental, version 0.
    approved vision, strategy and roadmap order, with the top ready item named; it then stops and does not start a
    change.
 3. **It calls Product and the Architect, except in a meeting run,** keeps the dated notes file, and puts each
-   question to you one at a time. You approve, and you order the roadmap. The two roles propose edits in the notes file; neither edits the
-   vision or the roadmap. At your word, the planning lead writes the approved text into `VISION.md` and `ROADMAP.md`.
+   question to you one at a time. You approve, and you order the roadmap. The two roles propose edits in the notes
+   file; neither edits the vision or the roadmap. At your word, the planning lead writes the approved text into `VISION.md` and `ROADMAP.md`.
 
 ## Adding the delivery layer
 
