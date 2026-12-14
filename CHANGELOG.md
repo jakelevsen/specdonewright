@@ -3,6 +3,13 @@
 Each version says what it contains, whether a project's profile must change, and which OpenSpec versions it supports.
 The supported range is the `openspec` field in `package.json`.
 
+## v0.1.2
+
+- **Moved:** the repository is now `specdonewright/specdonewright`. Install with
+  `npx github:specdonewright/specdonewright#<tag>`. The old address redirects, so earlier installs keep working.
+- **Supported OpenSpec:** `~1.3.0`.
+- **Profile change needed:** none.
+
 ## v0.1.1
 
 - **Fix:** `gate.mjs` now passes a project's ESLint as installed: the filter that drops control characters from what it
@@ -34,7 +41,7 @@ The first release.
   and reinstall pull requests and a valid change (test plan, groups ticked, archive all ticked). An archive pull request
   also needs a usage record in the archived review notes (`Usage: recorded` or `Usage: missing: <reason>`) and, when the
   profile names a trials log, a retro entry naming the change. Exit 0 passed, 1 a rule failed, 2 could not judge.
-- **Install script:** `npx github:jakelevsen/specdonewright#v0.1.0 install --layers planning[,delivery]`, or the developer
+- **Install script:** `npx github:specdonewright/specdonewright#v0.1.0 install --layers planning[,delivery]`, or the developer
   form with `--ref`. It checks Git, Node 22 or later and OpenSpec first, copies the layers, writes
   `.claude/team/manifest.json`, creates the profile, and adds `team:check` (and with delivery, `team:gate`) to
   `package.json`. It refuses to overwrite edited core files without `--force`.
