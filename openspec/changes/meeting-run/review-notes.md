@@ -2,11 +2,27 @@
 
 ## Open questions
 
-1. Owner: should the leftover of R34 stay one row (due-check, standing agenda, vision-impact line), or should it be
-   dropped in part? Recommendation: keep one reworded row, `later`. The owner's input does not say whether the
-   vision-impact line belongs to the meeting notes, so I left it out of this change. Triage: owner decides.
-2. Architect: is `planning-layer` or `roadmap-review-mode` also modified by the new run (they may list the planning
-   runs)? I changed only `planning-lead` after reading it; I did not read the other two. Triage: settle in design.
+1. Closed (owner, round 1): R34 leftover is the due-check and the standing agenda; the vision-impact line is taken in
+   by Product's after-meeting review; meeting notes are dropped. Recommended row: "An optional weekly planning meeting
+   in the planning layer, started by the owner: a due-check, a standing agenda", `later`. The owner approves the row.
+2. Closed (Architect, round 1): only `planning-lead` is modified.
+3. Design: how are meeting edits marked not final? The owner said "potentially marking the updates as non-finalized"
+   and "just workflow", so I did not invent a mechanism. Recommendation: the lightest thing that works with no new
+   file, for example a plain marker line on the changed roadmap or vision rows that the closing step removes. Triage:
+   settle in design; owner confirms if it adds any file or format.
+4. Design: how does the person running the session close it, and what does each close do? Recommendation: one explicit
+   close step in the skill (the person says so in the chat), which removes the not-final marks and then runs or skips
+   Product's review. Triage: settle in design.
+5. Design: does Product's review depend on how the meeting closes (owner: "may be dependent on how meeting ends")?
+   Recommendation: it runs when the person closing asks for it, and not otherwise, so a quick meeting adds nothing.
+   Triage: owner decides, since "may" leaves it open.
+6. Architect: does the after-meeting review need the Architect too? The owner named only Product, so it is left out.
+   I think it is not needed: the room already did the Architect's thinking, and the review's questions are about
+   vision, strategy and roadmap gaps. Triage: Architect to confirm in design; owner decides if the Architect asks to be
+   kept.
+7. Design (from owner decision 1): with no notes file and no attendee list, what does the lead write when the chat
+   gives no clear direction on where a thing goes? Recommendation: it asks the room, and writes nothing until told.
+   Triage: settle in design.
 
 ## Architect review, round 1
 
@@ -40,5 +56,20 @@ Findings:
    not as a note, and name how it is checked.
 
 No blockers. One change, no split.
+
+## Owner decisions
+
+2026-12-14, on the round-1 proposal (owner's words quoted):
+
+1. Notes: "the 'dated notes' line sounds a little strict. I do not think we need a list of people in the room. Planning
+   meetings are generally a little loose and iterative. Just someone in chat saying where to put it is enough." No
+   attendee list and no formal notes file; someone in the chat saying where a thing goes is the direction to write it.
+2. Rest of R34 (open question 1): "I am ok with product reviewing to see if strategy or vision is impacted (or anything
+   missing in strategy and roadmap). It may be dependent on how meeting ends." Product's review after the meeting
+   covers vision and strategy impact and gaps in the strategy and roadmap; whether it runs may depend on how the
+   meeting ends.
+3. Ending (Architect finding 3): "agreed. Though it may just be workflow (potentially marking the updates as
+   non-finalized) and it is up to the person running the session to close." The run ends by naming the top ready item,
+   but meeting edits may stay marked not final until the person running the session closes it.
 
 Rounds: 1
