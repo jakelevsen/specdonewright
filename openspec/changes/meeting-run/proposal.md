@@ -38,7 +38,17 @@ None.
 
 ## Impact
 
-- `.claude/skills/team-planning-lead/SKILL.md` and `.claude/team/planning.md` (the run is named and described there).
+- `layers/planning/.claude/skills/team-planning-lead/SKILL.md`: the description line ("Calls Product and the
+  Architect") and step 1 (the run list) name the meeting run, and step 2 (the hand-off) is skipped in it. Net growth is a
+  few lines; the file is 1.3 KB.
+- `layers/planning/.claude/team/planning.md`: a short paragraph for the meeting run in the Roadmap review section. Keep
+  the section's order and its **First run** paragraph, which `scripts/roadmap-review.test.mjs` checks. The text must name
+  no delivery role, `team-lead` or `review-notes.md`: `scripts/installed-tree.test.mjs` fails a planning-only install that
+  does. Neither test caps size.
+- `README.md`, "Using planning alone", steps 2 and 3: they list the runs and say the lead "calls Product and the
+  Architect", so they gain the meeting run.
+- `.claude/` copies of the two files above in this repository: installed from `layers/planning/`, so re-installed, not
+  edited by hand.
 - `openspec/specs/planning-lead/spec.md` (changed through this change's delta).
 - `ROADMAP.md`: the R34 row.
 - Nothing changes for delivery runs or for the planning-only install, which still carries the lead as a skill only.
