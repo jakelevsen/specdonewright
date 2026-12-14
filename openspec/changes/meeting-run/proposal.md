@@ -14,7 +14,7 @@ and the developers answer product questions themselves).
 
 R34 covers four things: a due-check, a standing agenda, meeting notes, and a vision-impact line. This change delivers
 the meeting run, which is the owner's need, and takes in the vision-impact line: after the meeting Product reviews
-whether vision or strategy is affected, and what is missing in the strategy and roadmap. Meeting notes are dropped
+whether the roadmap edits affect the strategy or vision, and keeps the roadmap coherent with them. Meeting notes are dropped
 (the owner wants nothing heavier than the chat). The due-check and the standing agenda stay on the roadmap as the rest
 of R34.
 
@@ -29,8 +29,9 @@ of R34.
 - The lead checks the result against the roadmap rules (each milestone has a goal and an exit test, each item names its
   milestone and strategy point, the order is approved) and names gaps for the room to settle, without filling them.
 - The lead writes only what the room approves into the roadmap and vision.
-- After the meeting, Product reviews the result for impact on vision and strategy, and for gaps in the strategy and
-  roadmap. Whether this review runs may depend on how the meeting closes.
+- After the meeting, Product reviews the roadmap edits only for whether they affect the strategy or vision and stay
+  coherent with them, and names what does not fit. Product drafts no work items or proposals from the meeting: the
+  room owns those.
 - The run ends by naming the top ready item, as the other runs do. Meeting edits may stay marked not final until the
   person running the session closes it. How the marking works and how the session closes are open for design (see
   review-notes.md).
@@ -51,8 +52,8 @@ None.
 ## Impact
 
 - `layers/planning/.claude/skills/team-planning-lead/SKILL.md`: the description line ("Calls Product and the
-  Architect") and step 1 (the run list) name the meeting run, and step 2 (the hand-off) is replaced in it by the optional
-  Product-only review. Net growth is a few lines; the file is 1.3 KB.
+  Architect") and step 1 (the run list) name the meeting run, and step 2 (the hand-off) is replaced in it by Product's
+  coherence review after the meeting. Net growth is a few lines; the file is 1.3 KB.
 - `layers/planning/.claude/team/planning.md`: a short paragraph for the meeting run in the Roadmap review section. Keep
   the section's order and its **First run** paragraph, which `scripts/roadmap-review.test.mjs` checks. The text must name
   no delivery role, `team-lead` or `review-notes.md`: `scripts/installed-tree.test.mjs` fails a planning-only install that

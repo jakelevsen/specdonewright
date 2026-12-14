@@ -16,6 +16,7 @@
 5. Design: does Product's review depend on how the meeting closes (owner: "may be dependent on how meeting ends")?
    Recommendation: it runs when the person closing asks for it, and not otherwise, so a quick meeting adds nothing.
    Triage: owner decides, since "may" leaves it open.
+   Closed (owner, 2026-12-14): see Owner decisions 4.
 6. Architect: does the after-meeting review need the Architect too? The owner named only Product, so it is left out.
    I think it is not needed: the room already did the Architect's thinking, and the review's questions are about
    vision, strategy and roadmap gaps. Triage: Architect to confirm in design; owner decides if the Architect asks to be
@@ -104,5 +105,14 @@ Findings:
 3. Ending (Architect finding 3): "agreed. Though it may just be workflow (potentially marking the updates as
    non-finalized) and it is up to the person running the session to close." The run ends by naming the top ready item,
    but meeting edits may stay marked not final until the person running the session closes it.
+
+4. Product's review (Q5, Architect round 2 finding 1): "product does NOT work on proposals of any work items. Just
+   reviews if roadmap impacts strategy or vision. Still leverage product to keep roadmap coherent with strategy and
+   vision." Product's after-meeting review is limited to that coherence check and drafts no work items or proposals.
+   Lead's reading, for the owner to correct: the review runs at the session's close (not only on request).
+5. The R34 row as recommended: "An optional weekly planning meeting in the planning layer, started by the owner: a
+   due-check, a standing agenda", S2, S6, `later`. S3 stays cited in the proposal only, not on the row (Architect
+   round 2 finding 3).
+6. Go to design: approved.
 
 Rounds: 2
