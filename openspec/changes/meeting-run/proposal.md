@@ -64,8 +64,8 @@ None.
   does. Neither test caps size.
 - `README.md`, "Using planning alone", steps 2 and 3: they list the runs and say the lead "calls Product and the
   Architect", so they gain the meeting run.
-- `.claude/` copies of the two files above in this repository: installed from `layers/planning/`, so re-installed, not
-  edited by hand.
+- `.claude/` copies of the two files above in this repository: installed from `layers/planning/`, so re-installed by the owner
+  from the release tag after this change ships, not edited by hand.
 - `openspec/specs/planning-lead/spec.md` (changed through this change's delta).
 - `ROADMAP.md`: the R34 row, reworded as above to the due-check and the standing agenda.
 - `ROADMAP.md`: an `## Ideas` section after the Items table (this change creates it with its opening line);

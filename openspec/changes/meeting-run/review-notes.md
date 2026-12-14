@@ -101,6 +101,28 @@ Findings:
 5. Carried forward, unchanged: round-1 findings 1, 2, 3, 4 and 6 are for specs and design; open questions 3, 4, 5 and 7
    are design. Finding 2 of round 1 also needs "Rounds:" to stay 0 unless the optional review runs.
 
+## Architect review, specs round 1
+
+Checked the delta against the design, owner decisions 1 to 10 and the current `planning-lead` spec. The three MODIFIED
+blocks repeat their whole requirement (runs, questions rules, hands over), with all earlier scenarios kept. Each
+requirement is testable and states behaviour. Open questions 11 and 12 are accepted as triaged. No blockers.
+
+Findings:
+1. Non-blocker: "The meeting run writes only where the room says" marks only a change "to an existing roadmap row or
+   vision heading", but "The room places an idea" writes a row marked `[not final]`, and Product reviews only marked
+   edits. A new row or heading the room adds would be unmarked and never reviewed. Say that a row or heading the lead
+   adds or changes is marked (design decision 1 says "changes"). Tasks follow the wider reading.
+2. Non-blocker: "The close" says Product reads "only the marked edits" and also hands it the vision and the strategy.
+   Say Product reads the marked edits, the vision and the strategy, and not the Ideas section or idea docs (the scenario
+   already says it that way).
+3. Non-blocker: the idea requirement is long and holds about ten rules in one block. It is testable through its seven
+   scenarios; consider no split, only awareness at archive.
+4. Non-blocker: the spec does not require the `## Ideas` section, its opening line or the `planning.md` sentence on
+   ideas. They are in the design and covered by tasks; no spec change needed.
+5. Escalation, process (not spec): the design's Migration Plan says to re-install the `.claude/` copies. The profile
+   says only the owner reinstalls, from a tag, and to stop and ask before reinstalling; `layers/` changes reach the
+   installed copy only after a release. The tasks mark the reinstall owner-gated and do not run it in apply.
+
 ## Lead notes
 
 - Round 2, Architect finding 2: Impact reworded by the lead (step 2 is replaced by the optional Product-only review, not
@@ -110,6 +132,11 @@ Findings:
   wording (Q10) to the proposal's What Changes and Impact.
 
 - Design: no engineering role notes; the change is docs and skill text only, with no code, data or server.
+
+- Specs round 1: findings 1 (mark added or changed rows) and 2 (Product reviews only marked edits, reading the vision
+  and strategy to judge them) fixed in the spec by the lead. Finding 5 is not a new owner question: reinstalls are
+  already an owner stop after a release, so the design and proposal now say the owner re-installs from the release tag;
+  tasks group 2 is that owner step. Findings 3 and 4 need no change (scenarios cover 3; design and tasks cover 4).
 
 ## Owner decisions
 
@@ -153,4 +180,4 @@ Findings:
 10. Q8 size: "yes" (about 24 net lines in skills and core files). Q9: "yes", Product's coherence review runs at every
     close.
 
-Rounds: 2
+Rounds: 3

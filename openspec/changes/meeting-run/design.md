@@ -139,7 +139,7 @@ lines: what a meeting run is, the marker, the close, Product's limited review, t
 and `docs/ideas/`. It names no
 delivery role, `team-lead` or `review-notes.md`. `README.md` "Using planning alone" steps 2 and 3: the run list gains
 the meeting run, and "It calls Product and the Architect" gains "except in a meeting run", about +3 lines. The `.claude/`
-copies are re-installed from `layers/planning/`. Total in skills and core files is about 24 net lines (12 + 9 + 3), over the 10 a
+copies are re-installed by the owner from the release tag after this change ships. Total in skills and core files is about 24 net lines (12 + 9 + 3), over the 10 a
 change may add without the owner's yes (see Open Questions).
 
 ## Risks / Trade-offs
@@ -155,8 +155,8 @@ change may add without the owner's yes (see Open Questions).
 ## Migration Plan
 
 Edit the two sources in `layers/planning/`, README and ROADMAP.md (R34 row and the new Ideas section), this profile's
-"Also read when relevant" line (`docs/ideas/`), re-install the
-`.claude/` copies, run the tests. Rollback is reverting the pull request; nothing in a project's data changes. `docs/ideas/` is created by the first idea, not by this change.
+"Also read when relevant" line (`docs/ideas/`), run the tests; the owner re-installs the
+`.claude/` copies from the release tag after this change ships. Rollback is reverting the pull request; nothing in a project's data changes. `docs/ideas/` is created by the first idea, not by this change.
 
 ## Open Questions
 
