@@ -1,6 +1,6 @@
 {
   "name": "specdonewright",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "license": "MIT",
   "description": "A small team of Claude Code roles for OpenSpec projects, installed per project as pinned layers.",
   "private": true,
@@ -9,7 +9,7 @@
     "specdonewright": "scripts/install.mjs"
   },
   "repository": "github:specdonewright/specdonewright",
-  "openspec": "~1.3.0",
+  "openspec": "^1.3.0",
   "engines": {
     "node": ">=22"
   },

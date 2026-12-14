@@ -181,9 +181,13 @@ function checkPrerequisites(target, supportedRange) {
       const found = /\d+(\.\d+){0,2}/.exec(declared);
       const version = installed ?? (found && parseVersion(found[0]) ? found[0] : null);
       if (version === null || !satisfies(version, supportedRange)) {
-        failures.push(
-          `${OPENSPEC_PACKAGE} ${installed ? `${installed} (installed in node_modules)` : `${declared} in package.json`} is outside ${supportedRange}, the range this specdonewright ` +
-          `version supports. Run:\n    ${add}`);
+        const what = `${OPENSPEC_PACKAGE} ${installed ? `${installed} (installed in node_modules)` : `${declared} in package.json`}`;
+        // A newer major is not fixed by a downgrade, which can break the OpenSpec files the project generated with it.
+        const newer = version !== null && parseVersion(version)[0] > parseVersion(/\d+/.exec(supportedRange)[0])[0];
+        failures.push(newer
+          ? `${what} is newer than ${supportedRange}, the range this specdonewright version supports. Do not downgrade: ` +
+            `wait for a specdonewright version that supports it (CHANGELOG.md says which do).`
+          : `${what} is outside ${supportedRange}, the range this specdonewright version supports. Run:\n    ${add}`);
       }
     }
   }

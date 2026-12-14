@@ -4,6 +4,7 @@ import { cpSync, existsSync, readFileSync, readdirSync, rmSync, statSync, symlin
 import { join, relative } from 'node:path';
 import { test } from 'node:test';
 import { addProfileLine, sha256 } from './install.mjs';
+import { satisfies } from './semver.mjs';
 import {
   REAL_ROOT, EXISTING_PROJECT_CONFIG, check, commitChange, git, install, listFiles, makeClone, makeProject, read, tmp,
   topLevelBlocks, write,
@@ -1162,4 +1163,31 @@ test('Journey, a chore pull request: a README edit passes; editing only the AGEN
   r = check(project);
   assert.equal(r.status, 1, r.out);
   assert.deepEqual(lineOf(r.out, 'edited:'), ['  edited:    AGENTS.md (specdonewright block)']);
+});
+
+test('The real range takes every OpenSpec 1.x from 1.3.0, the versions a mature project is likely on', () => {
+  const range = JSON.parse(read(REAL_ROOT, 'package.json')).openspec;
+  for (const v of ['1.3.0', '1.3.1', '1.10.0', '1.17.0', '1.99.0']) assert.ok(satisfies(v, range), `${v} is outside ${range}`);
+  for (const v of ['1.2.9', '2.0.0', '2.4.1']) assert.ok(!satisfies(v, range), `${v} is inside ${range}`);
+});
+
+test('An OpenSpec newer than the range is told not to downgrade, and nothing is copied', () => {
+  const clone = makeClone({ range: '^1.3.0' });
+  const pkgJson = JSON.stringify({ name: '@fission-ai/openspec', version: '2.4.1' });
+  const project = makeProject({ openspec: '^2.4.1', extraFiles: { 'node_modules/@fission-ai/openspec/package.json': pkgJson } });
+  const before = listFiles(project);
+  const r = install(clone, project, '--layers', 'planning', '--ref', 'v0.1.0');
+  assert.notEqual(r.status, 0, r.out);
+  assert.match(r.out, /2\.4\.1 \(installed in node_modules\) is newer than \^1\.3\.0/);
+  assert.match(r.out, /Do not downgrade/);
+  assert.doesNotMatch(r.out, /npm i -D/);
+  assert.deepEqual(listFiles(project), before);
+});
+
+test('An OpenSpec older than the range is still told how to upgrade', () => {
+  const clone = makeClone({ range: '^1.3.0' });
+  const r = install(clone, makeProject({ openspec: '1.2.0' }), '--layers', 'planning', '--ref', 'v0.1.0');
+  assert.notEqual(r.status, 0, r.out);
+  assert.match(r.out, /is outside \^1\.3\.0/);
+  assert.match(r.out, /npm i -D @fission-ai\/openspec@\^1\.3\.0/);
 });

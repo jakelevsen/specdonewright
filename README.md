@@ -33,7 +33,7 @@ It does not capture the whole project, but it gets the point across.
 
 - **Both layers:** Git, Node 22 or later, and an OpenSpec project. That means `openspec/config.yaml`, and
   `@fission-ai/openspec` in `package.json` at a version in the range this release supports (the `"openspec"` field in
-  this repository's `package.json`, `~1.3.0` for v0.1.0).
+  this repository's `package.json`: `^1.3.0`, any OpenSpec 1.x from 1.3.0). OpenSpec 2.x is not supported yet.
 - **Planning layer:** Claude Code. The first run drafts the vision and roadmap if there are none.
 - **Delivery layer:** the planning layer, and the project's own docs for the rest of the doc map (the table in
   `docs/team-profile.md` that says which file is each doc: principles, architecture, branching, and so on).
@@ -42,10 +42,11 @@ The install checks Git, Node and the OpenSpec project and its version before it 
 
 ## Getting started in an OpenSpec project
 
-If the folder is not a Git repository yet, run `git init` first. If the project has no OpenSpec yet:
+If the folder is not a Git repository yet, run `git init` first. A project already on OpenSpec 1.3 or a later 1.x keeps
+its version. If the project has no OpenSpec yet:
 
 ```
-npm i -D @fission-ai/openspec@~1.3.0 && npx openspec init
+npm i -D @fission-ai/openspec@^1.3.0 && npx openspec init
 ```
 
 After `init`, check that `openspec/config.yaml` exists; the install stops without it. A run without a terminal skips it

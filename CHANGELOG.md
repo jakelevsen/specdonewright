@@ -3,6 +3,15 @@
 Each version says what it contains, whether a project's profile must change, and which OpenSpec versions it supports.
 The supported range is the `openspec` field in `package.json`.
 
+## v0.1.3
+
+- **Supported OpenSpec:** `^1.3.0`, any 1.x from 1.3.0 (was `~1.3.0`). A project already on a later 1.x installs
+  without a downgrade. Both layers were run on 1.3.1, 1.10.0 and 1.17.0: the `team-driven` schema validates, and a
+  change goes from `openspec new change` to `openspec archive` with the same results. OpenSpec 2.x is not supported yet.
+- **Install:** a project on a newer OpenSpec major than the range is told not to downgrade, instead of being given the
+  downgrade command.
+- **Profile change needed:** none.
+
 ## v0.1.2
 
 - **Moved:** the repository is now `specdonewright/specdonewright`. Install with
