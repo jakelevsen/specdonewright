@@ -137,6 +137,33 @@ Findings:
    1.6 and 1.7 or 3.1 verify it).
 3. Non-blocker: 1.6 asserts the step exists; the planted-copy failing case is in the task, so the check is seen failing.
 
+## Engineer review, group 1 round 1
+
+Rounds: 5
+
+Checked `git diff change/meeting-run..HEAD` against tasks 1.1 to 1.7, design decisions 1 to 7 and the planning-lead
+delta. `npm test` (273 pass, 0 fail, 2 skipped) and `npm run team:check` (32 files match) both ran and pass. Net size:
+SKILL.md +10, planning.md +6, README +0 lines (two lines made longer), about 16 in all, inside the design's 24. No
+delivery role, `team-lead` or `review-notes.md` in the planning-layer text. The test fails on a copy without step 2
+(planted copy, one report) and passes on the installed skill.
+
+Findings:
+1. Non-blocker: design decision 3 says the next meeting run starts by listing leftover `[not final]` marks and asking
+   the room to close or settle them. SKILL.md step 7 lists them at the close instead, and nothing says to ask the room.
+   Move the sentence to step 3 (or the start of a meeting run) and add "ask the room to close or settle them", or the
+   lead records the deviation in Lead notes.
+2. Non-blocker: README lines 88 and 90 now run to 154 and 144 characters, past the 120 wrap the file mostly keeps;
+   re-wrap them. SKILL.md line 3 (description) is one long line as before.
+3. Non-blocker: the checker needs "meeting run" and "call no agents" on one line, so re-wrapping step 2 would fail the
+   test on the real skill. It fails loudly, so acceptable; no change needed.
+4. Deviation, step 3 says "the roadmap and vision" for backticked file names: accepted. The install link test would
+   break on a backticked name that is not a path in the installed tree, and the meaning is the same. Non-blocker.
+5. Deviation, planning.md says "never first on the ready list" for "never the top ready item": accepted. The planted
+   copy test replaces the first "top ready item", so the original wording would have moved the target; the meaning is
+   the same. Non-blocker. Task 1.2's wording could be corrected in tasks.md by the lead.
+6. Non-blocker: no blockers. The ROADMAP edits match task 1.4 (R34 reworded, Ideas section after Items, no
+   `docs/ideas/` folder, no other mention of R34's old wording).
+
 ## Lead notes
 
 - Round 2, Architect finding 2: Impact reworded by the lead (step 2 is replaced by the optional Product-only review, not

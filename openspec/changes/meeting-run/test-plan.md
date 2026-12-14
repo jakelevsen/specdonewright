@@ -61,3 +61,42 @@ The change is skill and doc text plus one text test. Three ways of verifying are
 - The 1.6 text check (meeting-run step) into the living planning-lead checks. The profile names no living test plan, so
   none is edited.
 - The manual meeting-run journey above, as an owner check for the next release.
+
+## SQE read-through, task 3.1
+
+Read against `SKILL.md` (steps 1-7), `planning.md` (Roadmap review, Meeting run), README "Using planning alone" and
+`ROADMAP.md` (`## Ideas`, R34). Text check only; nothing run.
+
+**Covered (named text says it):**
+- Each run named and handed off, new project, meeting run named: SKILL steps 1 and 4 ("other runs"); README step 2.
+- No agents, no attendee list: SKILL step 2; `planning.md` Meeting run. Nothing named an attendee list in the skill (the
+  lead keeps none by silence only); weak but acceptable.
+- No notes file, no `Rounds:` line, Product's review not a round: SKILL step 7; `planning.md` Meeting run; README step 3
+  says the notes file is kept except in a meeting run.
+- Write where the room says, `[not final]` on row and heading, only what the room approves: SKILL step 3.
+- Unplaced idea: line shape and doc with `# Title` then the room's words, no question: SKILL step 3. Idea line not an
+  item, not ordered, not counted, never top ready item: `planning.md` Roadmap review; ROADMAP Ideas text.
+- Gaps named, never filled; rules from `planning.md`: SKILL step 3.
+- Close: marked edits, vision and strategy to one fresh Product; print; remove marks; top ready item; Product only with
+  model, tokens, duration, open misfits; stale `[not final]` listed first: SKILL step 7. Product drafts no work items:
+  `planning.md`.
+- Agent report is not approval: SKILL intro line (general, not meeting-specific; covers the scenario).
+- Delivery step absent: text names none (Auto check still to run).
+
+**Weak (covered in part):**
+- The room settles a misfit: step 7 prints Product's lines and lists open misfits, but nowhere says "write no fix on
+  Product's word; the room settles it by direction".
+- Product reads only the marked edits: step 7 lists what Product gets; it never says Product does not read Ideas or the
+  idea docs (follows by omission).
+- The doc is loose: "then the room's words" implies it; no text says no front matter, date or sections.
+- The idea line carries no `[not final]`: not stated.
+- Done when (SKILL) still says "the notes file says what is open"; not qualified for a meeting run.
+
+**Not covered by any text (4 scenarios):**
+- The room returns to an idea (append below, never rewrite, no second doc).
+- The room places an idea (row marked `[not final]` linked to the doc, line moved out of Ideas, doc kept).
+- The room drops an idea (line removed, `Dropped: <reason>` appended, doc kept, never deleted).
+- The lead never decides an idea's fate (neither places nor drops on its own).
+
+Verdict: task 3.1 is not ticked. The four idea-lifecycle scenarios need a sentence in SKILL step 3 (and ideally one in
+`planning.md`); the weak items need one clause each.
