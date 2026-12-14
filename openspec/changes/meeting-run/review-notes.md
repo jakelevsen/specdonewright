@@ -57,6 +57,39 @@ Findings:
 
 No blockers. One change, no split.
 
+## Architect review, round 2
+
+Checked the revision against the owner's input and the three owner decisions. Nothing is added beyond the owner's
+words, and the dropped items (attendee list, dated notes file, meeting notes) are the ones decisions 1 and 2 removed.
+No blockers.
+
+**Answer to open question 6:** the Architect is not needed after the meeting. The room, with the developers in it, has
+already done the Architect's thinking, and the review's three questions (vision impact, strategy impact, gaps in
+strategy and roadmap) are Product's. The cost of leaving the Architect out is that a meeting edit is not checked for
+fit with the architecture by an agent; that is covered by the developers present, and the owner can still ask for a
+roadmap review run afterwards. Closed (Architect, round 2); the owner decides only if they want the Architect kept.
+
+Findings:
+1. Non-blocker: the owner's input said the hand-off is "optionally, only if asked in that meeting". The proposal says
+   "After the meeting, Product reviews ..." and only that it "may depend on how the meeting closes", which reads as the
+   default. Reword to: the review is optional and runs only when the person closing asks for it (this is also the
+   recommendation in question 5, which is still the owner's to confirm).
+2. Non-blocker: Impact says step 2 (the hand-off) "is skipped during" the meeting run. That is no longer true: the
+   optional Product-only review is a hand-off. Say that step 2 is replaced in the meeting run by the optional review,
+   with Product only and no Architect.
+3. Non-blocker: Why ties the change to S3 ("developers answer product questions themselves"); the owner did not name
+   S3. It is a fair reading, but the owner should see it as Product's mapping, not their words. The R34 row keeps
+   S2, S6 only; say whether S3 is added to the row or only cited in the proposal.
+4. Non-blocker: Impact is otherwise accurate (files, the two binding tests, README steps, `.claude/` copies, spec delta,
+   R34 row). The R34 row in ROADMAP.md still has the old four-part text until the change is built, as intended.
+5. Carried forward, unchanged: round-1 findings 1, 2, 3, 4 and 6 are for specs and design; open questions 3, 4, 5 and 7
+   are design. Finding 2 of round 1 also needs "Rounds:" to stay 0 unless the optional review runs.
+
+## Lead notes
+
+- Round 2, Architect finding 2: Impact reworded by the lead (step 2 is replaced by the optional Product-only review, not
+  skipped). Findings 1 and 3 wait on the owner (Q5, and whether S3 goes on the R34 row).
+
 ## Owner decisions
 
 2026-12-14, on the round-1 proposal (owner's words quoted):
@@ -72,4 +105,4 @@ No blockers. One change, no split.
    non-finalized) and it is up to the person running the session to close." The run ends by naming the top ready item,
    but meeting edits may stay marked not final until the person running the session closes it.
 
-Rounds: 1
+Rounds: 2

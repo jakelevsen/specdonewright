@@ -51,8 +51,8 @@ None.
 ## Impact
 
 - `layers/planning/.claude/skills/team-planning-lead/SKILL.md`: the description line ("Calls Product and the
-  Architect") and step 1 (the run list) name the meeting run, and step 2 (the hand-off) is skipped during it. Net growth
-  is a few lines; the file is 1.3 KB.
+  Architect") and step 1 (the run list) name the meeting run, and step 2 (the hand-off) is replaced in it by the optional
+  Product-only review. Net growth is a few lines; the file is 1.3 KB.
 - `layers/planning/.claude/team/planning.md`: a short paragraph for the meeting run in the Roadmap review section. Keep
   the section's order and its **First run** paragraph, which `scripts/roadmap-review.test.mjs` checks. The text must name
   no delivery role, `team-lead` or `review-notes.md`: `scripts/installed-tree.test.mjs` fails a planning-only install that
