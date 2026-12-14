@@ -122,4 +122,11 @@ Findings:
    round 2 finding 3).
 6. Go to design: approved.
 
+7. Holding place for ideas (on design Q7, "ask the room and write nothing until told"): "we would want a holding place
+   (just throw ideas out there and we would review later) ... I don't want the flow of meeting to be slowed by always
+   asking where it should be placed. It should be ok to just capture the idea, to be placed / finalized later." The
+   owner thought an unprioritized "ideas" place already exists; it does not in this repo (the roadmap has milestones
+   and items only, each item needing a milestone and strategy point), so the change adds one. Q8 (size) and Q9 (Product
+   at every close) are still open for the owner.
+
 Rounds: 2
