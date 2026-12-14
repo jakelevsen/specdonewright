@@ -21,8 +21,13 @@ rules in it. A project supplies a **profile**:
 - **What it holds:** the vision and strategy in short, the doc map (which file plays each doc role below), the enabled roles and any project
   additions per role, the escalation triggers, what counts as production code, the hard stops, the checkpoints where the human
   reviews, the token budgets for a change and a spike, the model for each role if they differ, and, for a trial, the rubric.
-- **Which model:** whoever calls a role passes the model the profile names for it, if any; otherwise the agent file's
-  `model:` applies.
+- **Which model:** whoever calls a role always passes a model: the tier the profile names for it, if any, otherwise
+  the tier of the agent file's `model:`. Pass it as the tool you run in names it; a profile's own table overrides a row.
+
+  | Tier | Claude Code | GitHub Copilot |
+  |------|-------------|----------------|
+  | Sonnet | `sonnet` | `claude-sonnet-5.5` |
+  | Opus | `opus` | `claude-opus-5.5` |
 
 Core files are `.claude/team/`, the skills `.claude/skills/team-*/`, the agents `.claude/agents/team-*.md`, and
 the schema the layers sentence above names. To keep them portable, none may name the project; project knowledge

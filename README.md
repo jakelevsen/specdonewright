@@ -57,7 +57,7 @@ range does. `openspec init` asks which tools to set up. The install does not run
 from the project's folder:
 
 ```
-npx github:specdonewright/specdonewright#v0.1.2 install --layers planning
+npx github:specdonewright/specdonewright#v0.1.4 install --layers planning
 ```
 
 The install copies the files, writes `.claude/team/manifest.json`, creates `docs/team-profile.md` if there is none,
@@ -96,7 +96,7 @@ experimental, version 0.
 Run the same install again with both layers:
 
 ```
-npx github:specdonewright/specdonewright#v0.1.2 install --layers planning,delivery
+npx github:specdonewright/specdonewright#v0.1.4 install --layers planning,delivery
 ```
 
 It adds `delivery.md`, `team-lead`, the other roles and the schema. It does not change the schema itself, because that
@@ -118,6 +118,14 @@ Text outside the markers is never touched. It adds `.claude/team/gate.mjs` and `
 
 The first `team-lead` run asks you to allow `node .claude/skills/team-usage/usage.mjs`, which reads session cost.
 
+## GitHub Copilot
+
+Copilot's VS Code agent mode reads the `AGENTS.md` block and loads the skills and the `.claude/agents/` files, but it
+takes only full model ids: an agent's `model: sonnet` fails with "Model 'sonnet' is not available". Until the install
+writes Copilot's own agent files (R36, issue #9), the lead must pass a model on every call, as Copilot names it
+(`claude-sonnet-5.5`, `claude-opus-5.5`): the `.claude/team/README.md` "Which model" table. An agent picked directly,
+with no model passed, still fails. Copilot support is not yet proven end to end.
+
 ## Upgrading
 
 Run the install again with the new tag, in a branch of its own:
@@ -138,7 +146,7 @@ a pull request.
 To install the exact tag from a local clone, without `npx`:
 
 ```
-node <specdonewright>/scripts/install.mjs install --layers planning,delivery --target <project> --ref v0.1.2
+node <specdonewright>/scripts/install.mjs install --layers planning,delivery --target <project> --ref v0.1.4
 ```
 
 It reads each file from that tag with `git show`, so uncommitted and later work in the clone is not installed. In a

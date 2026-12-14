@@ -3,6 +3,16 @@
 Each version says what it contains, whether a project's profile must change, and which OpenSpec versions it supports.
 The supported range is the `openspec` field in `package.json`.
 
+## v0.1.4
+
+- **Models per tool:** the core README's "Which model" now has a table from tier (Sonnet, Opus) to each tool's model
+  id, Claude Code and GitHub Copilot. A lead always passes a model, as the tool it runs in names it, so roles start
+  under Copilot, which rejects the `sonnet` alias (issue #9). The profile template says to name tiers, and how to
+  override a row.
+- **README:** a GitHub Copilot section with the workaround until R36 writes Copilot's own agent files.
+- **Supported OpenSpec:** `^1.3.0`.
+- **Profile change needed:** none. A profile that names ids instead of tiers keeps working.
+
 ## v0.1.3
 
 - **Supported OpenSpec:** `^1.3.0`, any 1.x from 1.3.0 (was `~1.3.0`). A project already on a later 1.x installs
