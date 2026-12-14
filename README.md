@@ -85,11 +85,12 @@ experimental, version 0.
    "Vision and strategy" with the same vision link.
 2. **Run `/team-planning-lead`.** In a new project it runs the first run, described in the
    [Roadmap review section of `planning.md`](layers/planning/.claude/team/planning.md#roadmap-review); later it runs a
-   roadmap review, drafts the vision or strategy, or runs a meeting with you in the room. The first run ends with an approved vision, strategy and roadmap
-   order, with the top ready item named; it then stops and does not start a change.
-3. **It calls Product and the Architect, except in a meeting run,** keeps the dated notes file, and puts each question to you one at a time. You
-   approve, and you order the roadmap. The two roles propose edits in the notes file; neither edits the vision or the
-   roadmap. At your word, the planning lead writes the approved text into `VISION.md` and `ROADMAP.md`.
+   roadmap review, drafts the vision or strategy, or runs a meeting with you in the room. The first run ends with an
+   approved vision, strategy and roadmap order, with the top ready item named; it then stops and does not start a
+   change.
+3. **It calls Product and the Architect, except in a meeting run,** keeps the dated notes file, and puts each
+   question to you one at a time. You approve, and you order the roadmap. The two roles propose edits in the notes file; neither edits the
+   vision or the roadmap. At your word, the planning lead writes the approved text into `VISION.md` and `ROADMAP.md`.
 
 ## Adding the delivery layer
 

@@ -16,7 +16,7 @@ covers. Keep to the design's net size (about 24 lines in skills and core files, 
 - [x] 1.2 Edit `layers/planning/.claude/team/planning.md`: one paragraph after **First run** in the Roadmap review section
   (what a meeting run is, the marker, the close, Product's limited review, the gap check) and one sentence next to
   "Every item names its milestone" on ideas (a line linking to a doc under `docs/ideas/`, not an item, not ordered, not
-  counted toward an exit test, never the top ready item). Keep the section order and the **First run** paragraph. Name no
+  counted toward an exit test, never first on the ready list; changed from "top ready item" because the First run planted-copy test replaces the first such phrase). Keep the section order and the **First run** paragraph. Name no
   delivery role, `team-lead` or `review-notes.md`.
 - [x] 1.3 Edit `README.md`, "Using planning alone" steps 2 and 3: the run list gains the meeting run, and "It calls
   Product and the Architect" gains "except in a meeting run".
