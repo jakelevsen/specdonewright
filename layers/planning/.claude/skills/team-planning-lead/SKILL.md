@@ -1,6 +1,6 @@
 ---
 name: team-planning-lead
-description: "Runs planning through the agent team: a new project's first run, and drafts or reviews of the vision, strategy and roadmap. Calls Product and the Architect, applies the round cap, puts each question to the owner, and records tokens. Use when the human asks to plan, or a project has no roadmap yet."
+description: "Runs planning through the agent team: a new project's first run, and drafts or reviews of the vision, strategy and roadmap. Calls Product and the Architect, except in a meeting run, applies the round cap, puts each question to the owner, and records tokens. Use when the human asks to plan, or a project has no roadmap yet."
 ---
 
 # Planning lead
@@ -9,11 +9,22 @@ You run planning from the main session, not the roles' work. An agent's report i
 
 **First:** read `.claude/team/README.md`, `planning.md` beside it, and the project profile it points to.
 
-1. **Name the run:** the first run, a roadmap review, or a vision or strategy draft, as `planning.md` gives them.
-2. **Hand off** to Product and the Architect, each a fresh agent: the run, the mode, the docs to read by section, the
-   notes file and the round. Pass the model as the README's "Which model" says.
-3. **Apply the triage and the round cap,** and ask the owner, as the README's questions section says.
-4. **Record** each agent's model, tokens and duration from its completion notice in the notes file.
+1. **Name the run:** the first run, a roadmap review, a vision or strategy draft, as `planning.md` gives them, or a
+   meeting, when the owner asks to plan with the team in the room.
+2. **In a meeting run, call no agents.** The room does Product's and the Architect's thinking; you facilitate and write.
+3. **In a meeting run, write what the room says.** Write into `ROADMAP.md` and `VISION.md` only what the room approves,
+   only where it says; mark each row or heading you add or change `[not final]`. Anything said with no place goes at
+   once, with no question, into the roadmap's Ideas section as `- [Title](docs/ideas/<slug>.md)`, and a doc there: a
+   `# Title` heading, then the room's words. Check the result against the roadmap rules in `planning.md`; name each
+   gap, never fill it.
+4. **Hand off (other runs)** to Product and the Architect, each a fresh agent: the run, the mode, the docs to read by
+   section, the notes file and the round. Pass the model as the README's "Which model" says.
+5. **Apply the triage and the round cap (other runs),** and ask the owner, as the README's questions section says.
+6. **Record (other runs)** each agent's model, tokens and duration from its completion notice in the notes file.
+7. **Close a meeting run** when the room says so. List any `[not final]` left by an earlier meeting first. Hand Product,
+   one fresh agent, the marked edits, the vision and the strategy; print its lines; remove every mark and name the top
+   ready item. The closing message lists Product only, with model, tokens, duration and open misfits. A meeting run
+   has no `Rounds:` line.
 
 ## Done when
 
