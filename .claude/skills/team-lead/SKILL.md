@@ -23,7 +23,7 @@ If the roadmap has no ready item, stop: the planning lead's first run (`/team-pl
    exact headings of long docs and everything the step needs. Add nothing else, and no claim you have not read; context
    lives in files. Point only at what this change needs, not later milestones. Always pass a model on the call: the
    profile's model for that role and step if it names one, otherwise the `model:` read from the role's
-   `.claude/agents/team-<role>.md` on each call. Pass the alias (`sonnet`, `opus`), mapping "Sonnet" and "Opus" to it.
+   `.claude/agents/team-<role>.md` on each call. Pass it as the README's "Which model" table names it for the tool you run in.
    After the report of a role with no shell (no Bash in its `tools:`), commit its edits as written, say so in the
    notes, and run the OpenSpec commands its step needs.
 4. **Read the report**, then `review-notes.md`. Check the artifact with `openspec status`.
