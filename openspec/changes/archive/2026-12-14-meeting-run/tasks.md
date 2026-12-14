@@ -41,10 +41,10 @@ The profile says only the owner reinstalls here, from a tag, and to stop and ask
 lists the reinstall; it cannot happen in this pull request without the owner. Do not edit the `.claude/` copies by hand
 (`npm run team:check` fails on an edit).
 
-- [ ] 2.1 Owner, after the next release tag: reinstall with
+- 2.1 (moved to the owner queue at archive) Owner, after the next release tag: reinstall with
   `node scripts/install.mjs install --target . --layers planning,delivery --ref <tag>`, then `npm run team:check`.
   Apply leaves this open and records it under Open for the owner; archive does not wait for it.
-- [ ] 2.2 Owner, after 2.1: run one real meeting run and report whether any agent was called before the close, whether
+- 2.2 (moved to the owner queue at archive) Owner, after 2.1: run one real meeting run and report whether any agent was called before the close, whether
   unplaced things went to Ideas without a question, and whether the close ran Product once and removed the marks. The
   manual scenarios in the test plan pass on this report. Recorded under Open for the owner; archive does not wait.
 

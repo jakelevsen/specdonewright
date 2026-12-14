@@ -3,6 +3,14 @@
 Each version says what it contains, whether a project's profile must change, and which OpenSpec versions it supports.
 The supported range is the `openspec` field in `package.json`.
 
+## Unreleased
+
+- **Meeting run:** the planning lead has a fourth run, for planning with the team in the room. It calls no agents
+  until the close, writes only what the room says, marks changed rows `[not final]`, and at the close has one Product
+  agent check them against the vision and strategy. It keeps no notes file and no `Rounds:` line. Anything with no
+  place yet goes to a new Ideas section of `ROADMAP.md`, one line linking to a doc under `docs/ideas/`.
+- **Profile change needed:** none. Add `[ideas](../ideas/)` to the "Also read when relevant" line if wanted.
+
 ## v0.1.4
 
 - **Models per tool:** the core README's "Which model" now has a table from tier (Sonnet, Opus) to each tool's model

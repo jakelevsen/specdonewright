@@ -88,8 +88,9 @@ experimental, version 0.
    roadmap review, drafts the vision or strategy, or runs a meeting with you in the room. The first run ends with an
    approved vision, strategy and roadmap order, with the top ready item named; it then stops and does not start a
    change.
-3. **It calls Product and the Architect, except in a meeting run,** keeps the dated notes file, and puts each
-   question to you one at a time. You approve, and you order the roadmap. The two roles propose edits in the notes
+3. **It calls Product and the Architect, and keeps the dated notes file,** and puts each
+   question to you one at a time. (A meeting run is the exception: it calls no agents until the close, keeps no notes
+   file, and writes what the room says.) You approve, and you order the roadmap. The two roles propose edits in the notes
    file; neither edits the vision or the roadmap. At your word, the planning lead writes the approved text
    into `VISION.md` and `ROADMAP.md`.
 

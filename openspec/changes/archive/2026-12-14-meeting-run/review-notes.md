@@ -187,6 +187,21 @@ Findings (no blockers):
    unasked" does not conflict. The roadmap-review proposal of a placement is not in the skill, which is fine as design
    puts it in `planning.md`'s review, unchanged here.
 
+## Architect pre-archive review
+
+Read every project doc the change touches. Roadmap edits: none (R34 already reworded, Ideas section present; the Ready
+list does not mention R34's old wording).
+
+1. Non-blocker, fixed: `CHANGELOG.md` had no entry. Added an Unreleased entry for the meeting run and Ideas section.
+2. Non-blocker, fixed: root `README.md` step 3 read as if a meeting run kept the notes file. Reworded.
+3. Non-blocker, fixed: the layer `README.md` said the lead applies triage and the round cap in "a planning run" with no
+   exception. Added a one-line pointer saying a meeting run has none.
+4. Non-blocker, not fixed: the skill's frontmatter description still lists "applies the round cap" after the meeting
+   exception. A source edit with a text test beside it; fine to leave, or fold into a later skill change.
+5. No blocker. `docs/VISION.md`, the planning-layer and roadmap-review-mode specs and `team-profile.md` need no change.
+   The `planning-lead` spec delta modifies the three requirements that said "calls Product and the Architect" and
+   "keeps the notes", so archive fixes the main spec. Open for the owner: tasks 2.1 and 2.2, not blocking archive.
+
 ## Lead notes
 
 - Round 2, Architect finding 2: Impact reworded by the lead (step 2 is replaced by the optional Product-only review, not
@@ -207,6 +222,26 @@ Findings (no blockers):
 
 - Group 1 round 2: the lead re-wrapped SKILL.md lines 29 and 35 to 120 (engineer round 2 non-blocker). SQE's
   read-through round 2 found every scenario covered and ticked task 3.1.
+
+- Pre-archive: the lead fixed the skill description the Architect flagged ("applies the round cap" now sits before
+  "except in a meeting run"). Phase step 8: the profile names no living test plan and no help doc changes, so SQE has
+  nothing to promote; Product does not join, since the vision and strategy do not change. Tasks 2.1 and 2.2 (owner
+  steps) moved to `docs/process/owner-queue.md` under Manual steps waiting, so their boxes became plain lines.
+- Usage, all agents on Sonnet, tokens as each completion notice reported:
+  Product 3 runs, about 64k (proposal 17k, revision 16k, specs 31k).
+  Architect 7 runs, about 193k (proposal reviews 27k and 15k, design 31k, design revisions 23k and 33k, spec review and
+  tasks 40k, pre-archive 25k).
+  SQE 2 runs (one continued), about 72k (test plan 27k, read-through 21k and 24k).
+  Engineer: builder about 68k (group 1 30k, round 2 39k); reviewer about 56k (25k and 32k).
+  Main session (Opus) tokens and time not captured; cost not recorded for any run.
+
+- Archive link repoint: no link changed. The one `../` target, `../ideas/` in tasks.md 1.5, is inside a code span and
+  was skipped; none left unresolved.
+
+- Final check (Architect): the docs agree with the merged spec. Fixed the planning-lead spec's Purpose, which still said
+  the lead calls Product and the Architect in every run (open question 12). Left for the owner: `docs/ideas/` does not
+  exist yet, so the `../ideas/` link in `docs/process/team-profile.md` points at nothing until the first idea is
+  captured; ROADMAP's R34 row stays `later` because the weekly due-check is not built.
 
 ## Owner decisions
 
@@ -250,4 +285,6 @@ Findings (no blockers):
 10. Q8 size: "yes" (about 24 net lines in skills and core files). Q9: "yes", Product's coherence review runs at every
     close.
 
-Rounds: 4
+Usage: missing: main-session tokens and all dollar costs were not captured; agent tokens are in Lead notes.
+
+Rounds: 7
