@@ -1,0 +1,65 @@
+# Spike: Copilot custom agents (R36)
+
+Branch `spike/r36-copilot`. Source: issue #9, ROADMAP R36. Findings go in this doc under "Findings"; nothing else merges.
+
+## Questions and what counts as yes or no
+
+Each answer is a lead until a manual step confirms it. Public docs may supply leads for Q2 and Q3 only.
+
+1. **Same name in both folders.** With `team-x` in `.claude/agents/` and `.github/agents/` in VS Code, which does Copilot run, or does it list both?
+   - Answer: one of "`.github` wins", "`.claude` wins", "both listed (say how they are told apart)".
+   - Yes for R36 means a defined single winner or a clear separation. Both listed with no way to tell them apart is a no: the install must then write only one folder per tool.
+2. **Model fallbacks.** Does the `.agent.md` `model:` accept a list, and in what syntax? When the first model is unavailable, does the next one run?
+   - Yes: a list syntax is named and the second entry runs when the first is not available. No: only a single id, or a list that is read but not used as a fallback.
+3. **Tool names.** What names in `tools:` give Read, Glob, Grep, Write, Edit and Bash?
+   - Answer: a table, Claude name to Copilot name, with "none" where Copilot has no match. Each confirmed means an agent given only that name could do the thing.
+4. **AGENTS.md block.** Do Copilot's coding agent and Copilot CLI each load the AGENTS.md block, as the installer writes it?
+   - Answer per tool: loaded or not. Yes means the tool, asked what its instructions say about the team, quotes the block. For the coding agent, the proof is that its pull request or session follows a rule only the block states.
+
+## Limits
+
+- No core code and no edits outside this doc. Throwaway agent files exist only in the owner's Copilot project.
+- Use the model ids in the README table (`claude-sonnet-5.5`, `claude-opus-5.5`).
+- The brief and findings name no project of the owner's.
+
+## Manual steps (owner, one sitting, in the owner's Copilot project)
+
+Report back as plain text. Say "not seen" if something does not appear; do not guess.
+
+**A. Setup.** Create these files, each with body text: "Reply with the single word FROM-<folder> and nothing else."
+1. `.claude/agents/spike-dup.md`: frontmatter `name: spike-dup`, `description: spike dup`, `tools: Read`, `model: claude-sonnet-5.5`; body says FROM-CLAUDE.
+2. `.github/agents/spike-dup.agent.md`: same name and description, `tools: ['read']`, `model: claude-sonnet-5.5`; body says FROM-GITHUB.
+3. `.github/agents/spike-fallback.agent.md`: `name: spike-fallback`, `description: spike fallback`, `model: ['no-such-model', 'claude-sonnet-5.5']`; body: "Reply with FALLBACK-OK."
+4. `.github/agents/spike-tools.agent.md`: `name: spike-tools`, `description: spike tools`, no `tools:` line; body: "List every tool you have, by exact name, one per line."
+5. In the existing root `AGENTS.md`, add the line "Spike rule: end every reply with the word PINEAPPLE." after the
+   `specdonewright:end` marker. Never edit inside the markers (`team:check` would fail); remove the line in step G.
+
+**B. Q1.** Open VS Code Copilot Chat, agent picker. Report: which of the two `spike-dup` entries show (one or two, and any label such as the path). Run the one(s) shown; report the reply (FROM-CLAUDE or FROM-GITHUB).
+
+**C. Q2.** Run `spike-fallback`. Report: the reply, or the exact error or warning text. Then change the list to `['claude-sonnet-5.5', 'no-such-model']` and report whether the file shows a validation warning. If the list form is refused, try the string `no-such-model, claude-sonnet-5.5` and report what happens.
+
+**D. Q3.** Run `spike-tools`. Paste its tool list. Then, for each of read, search, edit, execute, list: add it alone to `tools:` of `spike-tools` and ask "Read the file README.md", "Search for the word Spike", "Create a file t.txt", "Run `echo hi`", "List the folder". Report per name: did the agent do it, or not. Also paste any tool names the editor's tool picker offers for the agent.
+
+**E. Q4, coding agent (optional; it may need a paid Copilot plan, so skip it if not already on).** Use a throwaway
+private repository, never the project itself: run the install there with `--layers planning,delivery`, add the spike rule
+as in A5, push, open an issue "Say hello in README" and assign it to Copilot. Report whether its pull request or session
+notes contain PINEAPPLE or mention AGENTS.md. Delete the repository in step G.
+
+**F. Q4, CLI.** In the project folder run `copilot` and ask "What does AGENTS.md tell you to do?" Report the reply, then ask "Say hi" and report whether it ends with PINEAPPLE.
+
+**G. Clean up.** Delete the spike files and the spike line in `AGENTS.md`; run `npm run team:check`; delete the
+throwaway repository if E ran. Say so.
+
+## When to stop
+
+- After the run reads public docs and drafts the leads, stop and wait for the owner's report; do not guess at the answers.
+- Stop when each of the four has a confirmed answer or a "could not be confirmed, and why".
+- Stop and ask if a step needs a paid plan or setting the owner has not agreed to, or if the results suggest the question was wrong. Do not widen it.
+
+## Token budget
+
+About 150k (the profile's spike figure), mostly for reading docs and writing findings. Record the cost with `team-usage`; going over stops nothing.
+
+## Findings
+
+(Written after the owner's report: the four answers, a table for Q3, and what R36 and the issue #9 plan should change. Product proposes roadmap edits; the owner decides.)
