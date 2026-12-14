@@ -143,12 +143,6 @@ node <specdonewright>/scripts/install.mjs install --layers planning,delivery --t
 It reads each file from that tag with `git show`, so uncommitted and later work in the clone is not installed. In a
 clone, it refuses to run without `--ref`.
 
-## Private repository
-
-While this repository (`jakelevsen/specdonewright`) is private, `npx github:jakelevsen/specdonewright#<tag>` needs the machine's git to reach GitHub with
-your credentials. If git cannot clone the repository, the `npx` form fails. The developer form with a local clone always
-works.
-
 ## Sending findings
 
 A project does not edit its installed core and does not send changes. At a retro, decide whether a lesson is the
