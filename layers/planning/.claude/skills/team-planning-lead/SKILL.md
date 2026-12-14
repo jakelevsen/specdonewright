@@ -1,6 +1,6 @@
 ---
 name: team-planning-lead
-description: "Runs planning through the agent team: a new project's first run, and drafts or reviews of the vision, strategy and roadmap. Calls Product and the Architect, except in a meeting run, applies the round cap, puts each question to the owner, and records tokens. Use when the human asks to plan, or a project has no roadmap yet."
+description: "Runs planning through the agent team: a new project's first run, and drafts or reviews of the vision, strategy and roadmap. Calls Product and the Architect and applies the round cap, except in a meeting run; puts each question to the owner, and records tokens. Use when the human asks to plan, or a project has no roadmap yet."
 ---
 
 # Planning lead

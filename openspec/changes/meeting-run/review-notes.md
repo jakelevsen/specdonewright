@@ -223,6 +223,19 @@ list does not mention R34's old wording).
 - Group 1 round 2: the lead re-wrapped SKILL.md lines 29 and 35 to 120 (engineer round 2 non-blocker). SQE's
   read-through round 2 found every scenario covered and ticked task 3.1.
 
+- Pre-archive: the lead fixed the skill description the Architect flagged ("applies the round cap" now sits before
+  "except in a meeting run"). Phase step 8: the profile names no living test plan and no help doc changes, so SQE has
+  nothing to promote; Product does not join, since the vision and strategy do not change. Tasks 2.1 and 2.2 (owner
+  steps) moved to `docs/process/owner-queue.md` under Manual steps waiting, so their boxes became plain lines.
+- Usage, all agents on Sonnet, tokens as each completion notice reported:
+  Product 3 runs, about 64k (proposal 17k, revision 16k, specs 31k).
+  Architect 7 runs, about 193k (proposal reviews 27k and 15k, design 31k, design revisions 23k and 33k, spec review and
+  tasks 40k, pre-archive 25k).
+  SQE 2 runs (one continued), about 72k (test plan 27k, read-through 21k and 24k).
+  Engineer: builder about 68k (group 1 30k, round 2 39k); reviewer about 56k (25k and 32k).
+  Main session (Opus) tokens and time not captured; cost not recorded for any run.
+  Usage: missing: main-session tokens and all dollar costs were not captured; agent tokens are recorded above.
+
 ## Owner decisions
 
 2026-12-14, on the round-1 proposal (owner's words quoted):
