@@ -10,9 +10,11 @@
    and "just workflow", so I did not invent a mechanism. Recommendation: the lightest thing that works with no new
    file, for example a plain marker line on the changed roadmap or vision rows that the closing step removes. Triage:
    settle in design; owner confirms if it adds any file or format.
+   Closed (design): a `[not final]` text appended to each changed row or heading; no file; removed at the close.
 4. Design: how does the person running the session close it, and what does each close do? Recommendation: one explicit
    close step in the skill (the person says so in the chat), which removes the not-final marks and then runs or skips
    Product's review. Triage: settle in design.
+   Closed (design): the person says close in chat; Product reviews, then the marks go and the top ready item is named.
 5. Design: does Product's review depend on how the meeting closes (owner: "may be dependent on how meeting ends")?
    Recommendation: it runs when the person closing asks for it, and not otherwise, so a quick meeting adds nothing.
    Triage: owner decides, since "may" leaves it open.
@@ -24,6 +26,11 @@
 7. Design (from owner decision 1): with no notes file and no attendee list, what does the lead write when the chat
    gives no clear direction on where a thing goes? Recommendation: it asks the room, and writes nothing until told.
    Triage: settle in design.
+   Closed (design): the lead asks the room and writes nothing until told.
+8. Design: the design adds about 17 net lines in skills and core files, over the 10 the process allows without the
+   owner's yes. Recommendation: yes (cut list in design.md). Triage: blocks this change; owner decides.
+9. Design: Product's review runs at every close, the lead's reading of owner decision 4. Triage: assumed; the design
+   states it and the owner may correct it.
 
 ## Architect review, round 1
 
