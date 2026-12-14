@@ -27,10 +27,15 @@
    gives no clear direction on where a thing goes? Recommendation: it asks the room, and writes nothing until told.
    Triage: settle in design.
    Closed (design): the lead asks the room and writes nothing until told.
-8. Design: the design adds about 17 net lines in skills and core files, over the 10 the process allows without the
-   owner's yes. Recommendation: yes (cut list in design.md). Triage: blocks this change; owner decides.
+   Superseded by owner decision 7: an idea with no clear place goes at once to an Ideas section of `ROADMAP.md`, with
+   no question to the room (design decision 4).
+8. Design: the design adds about 22 net lines in skills and core files (round 2, with the Ideas rule), over the 10 the
+   process allows without the owner's yes. Recommendation: yes (cut list in design.md; cuts reach about 16, not 10). Triage: blocks this change; owner decides.
 9. Design: Product's review runs at every close, the lead's reading of owner decision 4. Triage: assumed; the design
    states it and the owner may correct it.
+
+10. Proposal wording for the Ideas section (What Changes and Impact lines) is listed in design.md Open Questions for the
+    lead to apply. Triage: lead.
 
 ## Architect review, round 1
 
@@ -97,6 +102,9 @@ Findings:
 
 - Round 2, Architect finding 2: Impact reworded by the lead (step 2 is replaced by the optional Product-only review, not
   skipped). Findings 1 and 3 wait on the owner (Q5, and whether S3 goes on the R34 row).
+
+- Design round 2: merged the duplicated Migration Plan and Open Questions sections in design.md; applied the Ideas
+  wording (Q10) to the proposal's What Changes and Impact.
 
 ## Owner decisions
 
