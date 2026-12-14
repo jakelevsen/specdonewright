@@ -12,7 +12,7 @@ You run planning from the main session, not the roles' work. An agent's report i
 1. **Name the run:** the first run, a roadmap review, a vision or strategy draft, as `planning.md` gives them, or a
    meeting, when the owner asks to plan with the team in the room.
 2. **In a meeting run, call no agents.** The room does Product's and the Architect's thinking; you facilitate and write.
-3. **In a meeting run, write what the room says.** Write into `ROADMAP.md` and `VISION.md` only what the room approves,
+3. **In a meeting run, write what the room says.** Write into the roadmap and vision only what the room approves,
    only where it says; mark each row or heading you add or change `[not final]`. Anything said with no place goes at
    once, with no question, into the roadmap's Ideas section as `- [Title](docs/ideas/<slug>.md)`, and a doc there: a
    `# Title` heading, then the room's words. Check the result against the roadmap rules in `planning.md`; name each

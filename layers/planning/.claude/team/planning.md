@@ -28,7 +28,7 @@ and the profile, and works in this order, writing one-line proposals with a reas
 2. **Milestones:** does each give a user a result, its exit test observe every row, and no row hold history or run long?
 3. **Order:** is each item still wanted, one change, and placed after what it depends on and the risks it spikes?
 
-Every item names its milestone and the strategy point it serves; one that cannot is listed as such, not ordered. An idea with no place yet is a line linking to a doc under `docs/ideas/`: not an item, not ordered, not counted toward an exit test, and never the top ready item.
+Every item names its milestone and the strategy point it serves; one that cannot is listed as such, not ordered. An idea with no place yet is a line linking to a doc under `docs/ideas/`: not an item, not ordered, not counted toward an exit test, and never first on the ready list.
 
 **First run** of a new project, led by the planning lead, once the profile's doc map names the vision and roadmap files:
 Product drafts the vision and strategy, in short, for the owner to approve; then both roles draft the roadmap in this
