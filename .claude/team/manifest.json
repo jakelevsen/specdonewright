@@ -1,6 +1,6 @@
 {
-  "version": "0.1.1",
-  "commit": "609bd2b8cb73d272711af503b76c3593022577ed",
+  "version": "0.1.2",
+  "commit": "32ff88cd4f67b4517f3b39a6e171efc96c1b3109",
   "layers": [
     "planning",
     "delivery"
