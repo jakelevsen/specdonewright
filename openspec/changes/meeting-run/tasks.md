@@ -44,8 +44,11 @@ lists the reinstall; it cannot happen in this pull request without the owner. Do
 - [ ] 2.1 Owner, after the next release tag: reinstall with
   `node scripts/install.mjs install --target . --layers planning,delivery --ref <tag>`, then `npm run team:check`.
   Apply leaves this open and records it under Open for the owner; archive does not wait for it.
+- [ ] 2.2 Owner, after 2.1: run one real meeting run and report whether any agent was called before the close, whether
+  unplaced things went to Ideas without a question, and whether the close ran Product once and removed the marks. The
+  manual scenarios in the test plan pass on this report. Recorded under Open for the owner; archive does not wait.
 
 ## 3. Check the scenarios by reading [agent: team-sqe]
 
-- [ ] 3.1 Read the edited skill, `planning.md` and README against each scenario in the delta (runs named, no agents,
+- [ ] 3.1 Read the edited skill, `planning.md`, README and the `ROADMAP.md` Ideas section against each scenario in the delta (runs named, no agents,
   write where the room says, ideas, gaps, close, no `Rounds:` line, no notes file) and list any scenario no text covers.

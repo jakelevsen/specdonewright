@@ -123,6 +123,20 @@ Findings:
    says only the owner reinstalls, from a tag, and to stop and ask before reinstalling; `layers/` changes reach the
    installed copy only after a release. The tasks mark the reinstall owner-gated and do not run it in apply.
 
+## SQE review, tasks round 1
+
+Checked every scenario in `test-plan.md` against tasks.md. Verification is by text test (1.6, 1.7) and read-through (3.1);
+the manual meeting run is the owner's and is not a task. No blockers.
+
+Findings:
+1. Non-blocker: no task runs a real meeting. "Nothing is called during the meeting", the idea scenarios and the close
+   scenarios are only shown by a session; 3.1 reads text. Marked manual, owner, not blocking archive in the test plan; the
+   retro reads the usage record. Consider noting it under Open for the owner.
+2. Non-blocker: task 3.1 lists areas but not the scenario "Its text names no delivery step" (covered by 1.7) or the
+   `ROADMAP.md` Ideas section; 3.1 should also read `ROADMAP.md`. Every scenario still has a task (1.1 to 1.4 write it,
+   1.6 and 1.7 or 3.1 verify it).
+3. Non-blocker: 1.6 asserts the step exists; the planted-copy failing case is in the task, so the check is seen failing.
+
 ## Lead notes
 
 - Round 2, Architect finding 2: Impact reworded by the lead (step 2 is replaced by the optional Product-only review, not
@@ -137,6 +151,9 @@ Findings:
   and strategy to judge them) fixed in the spec by the lead. Finding 5 is not a new owner question: reinstalls are
   already an owner stop after a release, so the design and proposal now say the owner re-installs from the release tag;
   tasks group 2 is that owner step. Findings 3 and 4 need no change (scenarios cover 3; design and tasks cover 4).
+
+- Tasks round 1 (SQE): finding 1 added as task 2.2 (owner's real meeting run, manual, not blocking archive); finding 2
+  added the `ROADMAP.md` Ideas section to task 3.1. Finding 3 needs no change.
 
 ## Owner decisions
 
@@ -180,4 +197,4 @@ Findings:
 10. Q8 size: "yes" (about 24 net lines in skills and core files). Q9: "yes", Product's coherence review runs at every
     close.
 
-Rounds: 3
+Rounds: 4
