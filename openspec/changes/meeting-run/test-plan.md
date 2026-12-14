@@ -100,3 +100,20 @@ Read against `SKILL.md` (steps 1-7), `planning.md` (Roadmap review, Meeting run)
 
 Verdict: task 3.1 is not ticked. The four idea-lifecycle scenarios need a sentence in SKILL step 3 (and ideally one in
 `planning.md`); the weak items need one clause each.
+
+## SQE read-through, round 2
+
+Re-read at HEAD e5517d7. Text check only; nothing run.
+
+- Returns to an idea, places, drops, lead never decides: SKILL step 3 ("append below, never rewrite, no second doc";
+  "write the row marked, link the doc, remove the Ideas line, keep the doc"; "remove the line, append `Dropped: <reason>`";
+  "never delete a doc; never place or drop an idea unasked"). Covered.
+- Room settles a misfit: SKILL step 7 ("write no fix on its word, the room settles a misfit"; open misfits listed). Covered.
+- Product reads only marked edits: step 7 ("not Ideas or idea docs"). Covered.
+- Doc is loose: step 3 ("no front matter, date or sections"). Covered.
+- Idea line unmarked: step 3 ("an unmarked `- [Title](...)`"). Covered.
+- Stale marks listed first: moved to step 3 (start of a meeting run). Covered.
+- Done when: now says a meeting run has no notes file and the closing message says what is open. Covered.
+
+No scenario remains uncovered. Auto checks (`npm test`, `npm run team:check`) and the manual owner journey are still
+unrun and unverified.

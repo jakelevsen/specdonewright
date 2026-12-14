@@ -50,5 +50,5 @@ lists the reinstall; it cannot happen in this pull request without the owner. Do
 
 ## 3. Check the scenarios by reading [agent: team-sqe]
 
-- [ ] 3.1 Read the edited skill, `planning.md`, README and the `ROADMAP.md` Ideas section against each scenario in the delta (runs named, no agents,
+- [x] 3.1 Read the edited skill, `planning.md`, README and the `ROADMAP.md` Ideas section against each scenario in the delta (runs named, no agents,
   write where the room says, ideas, gaps, close, no `Rounds:` line, no notes file) and list any scenario no text covers.

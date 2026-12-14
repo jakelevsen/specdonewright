@@ -26,10 +26,11 @@ You run planning from the main session, not the roles' work. An agent's report i
 6. **Record (other runs)** each agent's model, tokens and duration from its completion notice in the notes file.
 7. **Close a meeting run** when the room says so. Hand Product, one fresh agent, the marked edits, the vision and the
    strategy, not Ideas or idea docs; print its lines; write no fix on its word, the room settles a misfit; remove every
-   mark and name the top ready item. The closing message lists Product only, with model, tokens, duration and open misfits. A meeting run
-   has no `Rounds:` line.
+   mark and name the top ready item. The closing message lists Product only, with model, tokens, duration and open
+   misfits. A meeting run has no `Rounds:` line.
 
 ## Done when
 
 The owner has approved what the run drafted, the roadmap's top ready item is named, and the notes file says what is
-open (in a meeting run, no notes file: the closing message says). Hand that over and stop: starting work on the item is not part of a planning run.
+open (in a meeting run, no notes file: the closing message says). Hand that over and stop: starting work on the item is
+not part of a planning run.

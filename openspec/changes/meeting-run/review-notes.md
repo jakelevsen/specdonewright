@@ -164,6 +164,29 @@ Findings:
 6. Non-blocker: no blockers. The ROADMAP edits match task 1.4 (R34 reworded, Ideas section after Items, no
    `docs/ideas/` folder, no other mention of R34's old wording).
 
+## Engineer review, group 1 round 2
+
+Rounds: 6
+
+Checked `git diff 5b6d361..HEAD` (README, SKILL.md, tasks.md note) against design decisions 3 and 4 and the spec.
+`npm test` (273 pass, 0 fail) and `npm run team:check` pass; ran again at HEAD.
+
+Round 1 findings: 1 fixed (SKILL.md step 3 now lists leftover marks and asks the room to close or settle them, as
+design 3 says). 2 fixed (README steps 2 and 3 re-wrapped under 120). 5 recorded in tasks.md 1.2.
+
+Round 2 additions match design 4: unmarked Ideas line, no front matter, date or sections, append and never rewrite, no
+second doc, placing (marked row, link, remove the line, keep the doc), dropping (`Dropped: <reason>`), never delete,
+never place or drop unasked, Product reads the marked edits and not Ideas. Done when covers the no-notes-file case.
+SKILL.md is 35 lines (+13 against the design's +12); about 19 net in all, inside 24. No delivery role, `team-lead` or
+`review-notes.md` named.
+
+Findings (no blockers):
+1. Non-blocker: SKILL.md lines 29 and 35 are 137 and 147 characters, past the 120 wrap (step 7's closing-message
+   sentence and the Done when line); re-wrap. Step 7 also wraps mid-sentence oddly ("A meeting run / has no").
+2. Non-blocker: the design says "an idea may also be added by hand"; the skill's "never place or drop an idea
+   unasked" does not conflict. The roadmap-review proposal of a placement is not in the skill, which is fine as design
+   puts it in `planning.md`'s review, unchanged here.
+
 ## Lead notes
 
 - Round 2, Architect finding 2: Impact reworded by the lead (step 2 is replaced by the optional Product-only review, not
@@ -181,6 +204,9 @@ Findings:
 
 - Tasks round 1 (SQE): finding 1 added as task 2.2 (owner's real meeting run, manual, not blocking archive); finding 2
   added the `ROADMAP.md` Ideas section to task 3.1. Finding 3 needs no change.
+
+- Group 1 round 2: the lead re-wrapped SKILL.md lines 29 and 35 to 120 (engineer round 2 non-blocker). SQE's
+  read-through round 2 found every scenario covered and ticked task 3.1.
 
 ## Owner decisions
 
