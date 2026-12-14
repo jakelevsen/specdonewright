@@ -187,6 +187,21 @@ Findings (no blockers):
    unasked" does not conflict. The roadmap-review proposal of a placement is not in the skill, which is fine as design
    puts it in `planning.md`'s review, unchanged here.
 
+## Architect pre-archive review
+
+Read every project doc the change touches. Roadmap edits: none (R34 already reworded, Ideas section present; the Ready
+list does not mention R34's old wording).
+
+1. Non-blocker, fixed: `CHANGELOG.md` had no entry. Added an Unreleased entry for the meeting run and Ideas section.
+2. Non-blocker, fixed: root `README.md` step 3 read as if a meeting run kept the notes file. Reworded.
+3. Non-blocker, fixed: the layer `README.md` said the lead applies triage and the round cap in "a planning run" with no
+   exception. Added a one-line pointer saying a meeting run has none.
+4. Non-blocker, not fixed: the skill's frontmatter description still lists "applies the round cap" after the meeting
+   exception. A source edit with a text test beside it; fine to leave, or fold into a later skill change.
+5. No blocker. `docs/VISION.md`, the planning-layer and roadmap-review-mode specs and `team-profile.md` need no change.
+   The `planning-lead` spec delta modifies the three requirements that said "calls Product and the Architect" and
+   "keeps the notes", so archive fixes the main spec. Open for the owner: tasks 2.1 and 2.2, not blocking archive.
+
 ## Lead notes
 
 - Round 2, Architect finding 2: Impact reworded by the lead (step 2 is replaced by the optional Product-only review, not
@@ -250,4 +265,4 @@ Findings (no blockers):
 10. Q8 size: "yes" (about 24 net lines in skills and core files). Q9: "yes", Product's coherence review runs at every
     close.
 
-Rounds: 4
+Rounds: 7
