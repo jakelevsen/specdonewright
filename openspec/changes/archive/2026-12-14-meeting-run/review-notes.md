@@ -238,6 +238,11 @@ list does not mention R34's old wording).
 - Archive link repoint: no link changed. The one `../` target, `../ideas/` in tasks.md 1.5, is inside a code span and
   was skipped; none left unresolved.
 
+- Final check (Architect): the docs agree with the merged spec. Fixed the planning-lead spec's Purpose, which still said
+  the lead calls Product and the Architect in every run (open question 12). Left for the owner: `docs/ideas/` does not
+  exist yet, so the `../ideas/` link in `docs/process/team-profile.md` points at nothing until the first idea is
+  captured; ROADMAP's R34 row stays `later` because the weekly due-check is not built.
+
 ## Owner decisions
 
 2026-12-14, on the round-1 proposal (owner's words quoted):
