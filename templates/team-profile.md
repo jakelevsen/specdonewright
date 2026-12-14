@@ -37,7 +37,9 @@ Add planning-notes only if planning runs' notes go somewhere other than docs/pla
 
 <!-- Which roles are enabled, any project additions per role, and any engineer disciplines. -->
 
-**Models.** Edit this rule to suit the project. A profile with no model rule means every role runs on Sonnet.
+**Models.** Edit this rule to suit the project. A profile with no model rule means every role runs on Sonnet. Name
+tiers (Sonnet, Opus), not ids: the core README's "Which model" table gives each tool's id. If a tool renames a model,
+override its row here, in the same table form.
 
 - Sonnet for every role, Security included.
 - Exceptions, on Opus: the Architect's review, design, tasks and design amendments of a Complex change; the Data
