@@ -137,4 +137,8 @@ Findings:
    and items only, each item needing a milestone and strategy point), so the change adds one. Q8 (size) and Q9 (Product
    at every close) are still open for the owner.
 
+8. Ideas shape (refines decision 7): "the 'ideas' are just in a separate section of the roadmap with 'links' to a
+   docs/ideas (next to docs/architecture). It's a holding tank so ideas and context aren't lost." Each idea is a line
+   in the roadmap's Ideas section linking to its own doc under `docs/ideas/`, which keeps the context said in the room.
+
 Rounds: 2
