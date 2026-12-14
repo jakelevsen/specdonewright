@@ -77,11 +77,13 @@ roadmap (the roadmap is a table of rows, and context would grow it).
 - *Roadmap line:* `- [Title](docs/ideas/<slug>.md)`: the title in the room's words, and the link. No ID, milestone,
   strategy point, owner, state or date. The section opens with one line saying what it is. No marker: an idea is not
   final by definition, and the close has nothing to remove.
-- *Idea doc, as little as possible:* a `# Title` heading (the same words as the roadmap line), the idea in a sentence or
-  two, then the context said in the room, in the room's words. No front matter, date, owner, state or section headings.
-  The lead writes it at once in the meeting, in the same step as the roadmap line, without asking the room.
-- *Template: none.* One sentence in the skill step gives the rule (heading, idea, context in the room's words). A
-  template file is a new file and a format the owner has not asked for, and the rule is short enough to hold in text.
+- *Idea doc, loose by design (owner decision 9):* a post-it so nothing is forgotten. Only a `# Title` heading (the
+  same words as the roadmap line) is fixed; the rest is whatever the room said, in its words, from one sentence to a
+  well-thought-out idea that was de-scoped or is to be revisited. No front matter, date, owner, state or required
+  sections. The lead writes it at once in the meeting, in the same step as the roadmap line, without asking the room.
+- *Template: none.* One sentence in the skill step gives the rule (a heading, then the room's words). A template would
+  make a post-it into a form. An idea may also be added by hand or from another run (for example work cut from a
+  change); this change sets only how the meeting run adds one.
 - *File name:* `docs/ideas/<slug>.md`, the slug the title in lower case with hyphens. No date, number or ID, so a name
   never needs to change when the idea is placed. A slug already in use is the same idea, so see the next point.
 - *Room returns to an idea:* yes, the lead adds to the existing doc, also without asking: it appends the new context

@@ -141,4 +141,8 @@ Findings:
    docs/ideas (next to docs/architecture). It's a holding tank so ideas and context aren't lost." Each idea is a line
    in the roadmap's Ideas section linking to its own doc under `docs/ideas/`, which keeps the context said in the room.
 
+9. Idea docs are loose: "The formatting and what to capture is really loose. As an analogy, it is the same as writing a
+   post-it note to not forget. It could be a sentence or two, or a well thought out idea but de-scoped or to be
+   revisited." Only the heading is fixed; the lead adjusted design decision 4 to say so.
+
 Rounds: 2
