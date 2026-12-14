@@ -37,6 +37,9 @@
 10. Proposal wording for the Ideas section (What Changes and Impact lines) is listed in design.md Open Questions for the
     lead to apply. Triage: lead.
 
+11. Specs: round 1 finding 2 said `Rounds:` stays 0 unless the optional review runs; design 6 and owner decision 10 (review at every close) say no `Rounds:` line at all. The delta follows design 6. Triage: non-issue (design and owner decision 10 supersede the finding).
+12. Specs: the Purpose line of `planning-lead` still says the lead calls Product and the Architect; a doc fix at archive, not in the delta (round 1 finding 1). Triage: defer to archive.
+
 ## Architect review, round 1
 
 Scope fits the owner's input; no wording goes beyond it. R34 leftover as one `later` row is sound (answer to 1 stands as
