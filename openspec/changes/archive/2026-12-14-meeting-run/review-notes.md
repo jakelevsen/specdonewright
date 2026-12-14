@@ -236,6 +236,9 @@ list does not mention R34's old wording).
   Main session (Opus) tokens and time not captured; cost not recorded for any run.
   Usage: missing: main-session tokens and all dollar costs were not captured; agent tokens are recorded above.
 
+- Archive link repoint: no link changed. The one `../` target, `../ideas/` in tasks.md 1.5, is inside a code span and
+  was skipped; none left unresolved.
+
 ## Owner decisions
 
 2026-12-14, on the round-1 proposal (owner's words quoted):
