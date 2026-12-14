@@ -164,8 +164,8 @@ Edit the two sources in `layers/planning/`, README and ROADMAP.md (R34 row and t
   `ROADMAP.md` Ideas section, the idea docs and the profile line are project docs, not counted. Recommendation: yes.
   Cut list, in order, if no: the unclosed-session clause (-2), the README gain (-3), the Product-model line in the
   closing message (-1) leaves about 18; getting to 10 also needs the `planning.md` paragraph cut to 3 lines, which drops
-  the roadmap-rules sentence the Ideas rule needs, so the Architect does not recommend going that far. Triage: blocks
-  this change; owner decides.
-- Review at every close (not on request) is the lead's reading of decision 4, which the owner may correct. Triage:
-  assumed; the design states it.
+  the roadmap-rules sentence the Ideas rule needs, so the Architect does not recommend going that far. Owner: yes
+  (decision 10).
+- Review at every close (not on request) is the lead's reading of decision 4, which the owner may correct. Owner: yes
+  (decision 10).
 - Proposal wording for the Ideas section (owner decision 8): applied to the proposal by the lead.

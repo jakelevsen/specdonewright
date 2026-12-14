@@ -106,6 +106,8 @@ Findings:
 - Design round 2: merged the duplicated Migration Plan and Open Questions sections in design.md; applied the Ideas
   wording (Q10) to the proposal's What Changes and Impact.
 
+- Design: no engineering role notes; the change is docs and skill text only, with no code, data or server.
+
 ## Owner decisions
 
 2026-12-14, on the round-1 proposal (owner's words quoted):
@@ -144,5 +146,8 @@ Findings:
 9. Idea docs are loose: "The formatting and what to capture is really loose. As an analogy, it is the same as writing a
    post-it note to not forget. It could be a sentence or two, or a well thought out idea but de-scoped or to be
    revisited." Only the heading is fixed; the lead adjusted design decision 4 to say so.
+
+10. Q8 size: "yes" (about 24 net lines in skills and core files). Q9: "yes", Product's coherence review runs at every
+    close.
 
 Rounds: 2
