@@ -2,6 +2,8 @@
 
 Branch `spike/r36-copilot`. Source: issue #9, ROADMAP R36. Findings go in this doc under "Findings"; nothing else merges.
 
+Approved by the owner, 2026-12-18.
+
 ## Questions and what counts as yes or no
 
 Each answer is a lead until a manual step confirms it. Public docs may supply leads for Q2 and Q3 only.
