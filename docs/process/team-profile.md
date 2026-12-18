@@ -38,8 +38,8 @@ strategy are in [docs/VISION.md](../VISION.md).
 | ux, device-testing, help | Not used: no UI, and no users but the projects that install it |
 | trials | [team-trials.md](team-trials.md) |
 
-Also read when relevant: [findings](../findings/) (input, never requirements), the [run status](run-status.md) and the
-[owner queue](owner-queue.md).
+Also read when relevant: [findings](../findings/) (input, never requirements), [ideas](../ideas/), the
+[run status](run-status.md) and the [owner queue](owner-queue.md).
 
 ## Roles
 

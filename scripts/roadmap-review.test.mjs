@@ -47,7 +47,14 @@ function checkPlanning(text) {
 
 const checkSkill = (text) => (text.includes('Roadmap review') ? [] : ['skill does not name "Roadmap review"']);
 
+// One checker over the lead skill text: a numbered step names the meeting run and says it calls no agents.
+function checkLeadSkill(text) {
+  const step = text.split(/\r?\n/).find((l) => /^\d+\. /.test(l) && /meeting run/i.test(l) && /call no agents/i.test(l));
+  return step ? [] : ['no numbered step says a meeting run calls no agents'];
+}
+
 const project = installPlanning();
+const lead = readFileSync(join(project, '.claude/skills/team-planning-lead/SKILL.md'), 'utf8');
 const planning = readFileSync(join(project, '.claude/team/planning.md'), 'utf8');
 const architect = readFileSync(join(project, '.claude/skills/team-architect/SKILL.md'), 'utf8');
 const product = readFileSync(join(project, '.claude/skills/team-product/SKILL.md'), 'utf8');
@@ -131,4 +138,13 @@ test('planted copy: Architect SKILL.md without "Roadmap review" is reported', ()
 
 test('planted copy: Product SKILL.md without "Roadmap review" is reported', () => {
   assert.notDeepEqual(checkSkill(plant(product, /Roadmap review/g, 'the review')), []);
+});
+
+test('the installed lead skill has a numbered step: a meeting run calls no agents', () => {
+  assert.deepEqual(checkLeadSkill(lead), []);
+});
+
+test('planted copy: a lead skill without that step is reported', () => {
+  const bad = checkLeadSkill(plant(lead, /^2\. \*\*In a meeting run, call no agents\.\*\*/m, '2. **Be brief.**'));
+  assert.equal(bad.length, 1);
 });

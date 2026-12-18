@@ -57,7 +57,7 @@ range does. `openspec init` asks which tools to set up. The install does not run
 from the project's folder:
 
 ```
-npx github:specdonewright/specdonewright#v0.1.4 install --layers planning
+npx github:specdonewright/specdonewright#v0.1.5 install --layers planning
 ```
 
 The install copies the files, writes `.claude/team/manifest.json`, creates `docs/team-profile.md` if there is none,
@@ -85,18 +85,21 @@ experimental, version 0.
    "Vision and strategy" with the same vision link.
 2. **Run `/team-planning-lead`.** In a new project it runs the first run, described in the
    [Roadmap review section of `planning.md`](layers/planning/.claude/team/planning.md#roadmap-review); later it runs a
-   roadmap review or drafts the vision or strategy. The first run ends with an approved vision, strategy and roadmap
-   order, with the top ready item named; it then stops and does not start a change.
-3. **It calls Product and the Architect,** keeps the dated notes file, and puts each question to you one at a time. You
-   approve, and you order the roadmap. The two roles propose edits in the notes file; neither edits the vision or the
-   roadmap. At your word, the planning lead writes the approved text into `VISION.md` and `ROADMAP.md`.
+   roadmap review, drafts the vision or strategy, or runs a meeting with you in the room. The first run ends with an
+   approved vision, strategy and roadmap order, with the top ready item named; it then stops and does not start a
+   change.
+3. **It calls Product and the Architect, and keeps the dated notes file,** and puts each
+   question to you one at a time. (A meeting run is the exception: it calls no agents until the close, keeps no notes
+   file, and writes what the room says.) You approve, and you order the roadmap. The two roles propose edits in the notes
+   file; neither edits the vision or the roadmap. At your word, the planning lead writes the approved text
+   into `VISION.md` and `ROADMAP.md`.
 
 ## Adding the delivery layer
 
 Run the same install again with both layers:
 
 ```
-npx github:specdonewright/specdonewright#v0.1.4 install --layers planning,delivery
+npx github:specdonewright/specdonewright#v0.1.5 install --layers planning,delivery
 ```
 
 It adds `delivery.md`, `team-lead`, the other roles and the schema. It does not change the schema itself, because that
@@ -146,7 +149,7 @@ a pull request.
 To install the exact tag from a local clone, without `npx`:
 
 ```
-node <specdonewright>/scripts/install.mjs install --layers planning,delivery --target <project> --ref v0.1.4
+node <specdonewright>/scripts/install.mjs install --layers planning,delivery --target <project> --ref v0.1.5
 ```
 
 It reads each file from that tag with `git show`, so uncommitted and later work in the clone is not installed. In a
