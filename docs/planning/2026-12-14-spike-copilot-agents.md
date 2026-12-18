@@ -24,6 +24,38 @@ Each answer is a lead until a manual step confirms it. Public docs may supply le
 - Use the model ids in the README table (`claude-sonnet-5.5`, `claude-opus-5.5`).
 - The brief and findings name no project of the owner's.
 
+## Leads from public docs (2026-12-18; leads only, the manual steps confirm)
+
+Read through a fetcher that summarises pages, so wording may be paraphrased.
+
+- **Q2.** VS Code's custom agent file reference (dated 2026-12-15) says `model` takes "a string or an array":
+  "Preferred model or ordered list of alternatives. Selecting the agent uses the first available model." A
+  `model-policy` field (default `preferred`; `required` blocks sending when none is available) also exists. GitHub's
+  custom agents configuration page shows `model` as a single string only, so the list may be VS Code only. Unknown ids:
+  not documented.
+- **Q3.** VS Code's built-in aliases are `execute`, `read`, `edit`, `search`, `agent`, `web`, `todo` (`*` is all).
+  GitHub's configuration page lists Claude names as compatible aliases, case insensitive, and ignores unknown names:
+
+  | Claude | Copilot |
+  |--------|---------|
+  | Read | `read` |
+  | Glob, Grep | `search` |
+  | Write, Edit | `edit` |
+  | Bash | `execute` |
+
+- **Q1.** Not documented. GitHub dedups agents by file name without `.md` or `.agent.md` across repo, organisation and
+  enterprise levels; nothing on `.claude/agents` beside `.github/agents`.
+- **Q4.** GitHub's repository instructions page says Copilot reads `AGENTS.md` anywhere in the repository, the nearest
+  one winning; it does not name the coding agent or the CLI.
+- **New lead, for issue #9.** The same VS Code reference says Claude-format agents in `.claude/agents/` have "supported
+  Claude tool and model names" mapped to VS Code's, with `model` accepting `sonnet`, `opus`, `haiku` and `inherit`. That
+  conflicts with the error in #9, so it may be a newer VS Code. Step B now also records the version and retries a team
+  agent picked directly.
+
+Sources: code.visualstudio.com/docs/agents/reference/custom-agent-file-reference,
+code.visualstudio.com/docs/copilot/customization/custom-agents, docs.github.com/en/copilot/reference/custom-agents-configuration,
+docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions.
+
 ## Manual steps (owner, one sitting, in the owner's Copilot project)
 
 Report back as plain text. Say "not seen" if something does not appear; do not guess.
@@ -36,7 +68,7 @@ Report back as plain text. Say "not seen" if something does not appear; do not g
 5. In the existing root `AGENTS.md`, add the line "Spike rule: end every reply with the word PINEAPPLE." after the
    `specdonewright:end` marker. Never edit inside the markers (`team:check` would fail); remove the line in step G.
 
-**B. Q1.** Open VS Code Copilot Chat, agent picker. Report: which of the two `spike-dup` entries show (one or two, and any label such as the path). Run the one(s) shown; report the reply (FROM-CLAUDE or FROM-GITHUB).
+**B. Q1.** Open VS Code Copilot Chat, agent picker. Report: which of the two `spike-dup` entries show (one or two, and any label such as the path). Run the one(s) shown; report the reply (FROM-CLAUDE or FROM-GITHUB). Also report the VS Code version (Help, About) and the Copilot Chat extension version, then pick `team-product` directly in the agent picker, ask "Say hi", and report whether it starts or shows "Model 'sonnet' is not available".
 
 **C. Q2.** Run `spike-fallback`. Report: the reply, or the exact error or warning text. Then change the list to `['claude-sonnet-5.5', 'no-such-model']` and report whether the file shows a validation warning. If the list form is refused, try the string `no-such-model, claude-sonnet-5.5` and report what happens.
 
