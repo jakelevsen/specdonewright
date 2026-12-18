@@ -67,6 +67,4 @@ A holding place for ideas with no place yet; each line links to a doc under `doc
 
 ## Open for the owner
 
-| Question | Affects | Recommendation |
-|----------|---------|----------------|
-| A personal and a commercial license before the repository goes public | Any public release or outside contributor | A lawyer drafts both; add the license files, then make the repository public. |
+None.
