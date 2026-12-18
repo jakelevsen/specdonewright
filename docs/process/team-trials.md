@@ -25,3 +25,6 @@ Skipped roles: Backend, Data and Security (docs and skill text only, not product
 decisions over 7 asks; manual steps: 2, in the owner queue. Lesson: the owner's picture of the meeting (loose, a
 holding place for ideas) came out in replies to the proposal and design, not up front; asking how a meeting actually
 runs before drafting would have saved two design rounds.
+
+Owner's real meeting run (task 2.2), after the reinstall from v0.1.5: "Real meeting went well" (2026-12-18). The three
+checks were not reported one by one.
